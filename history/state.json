@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-11-28T13:19:18.126047Z",
+  "last_success_started_at": "2026-11-29T13:36:09.866292Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -261,6 +261,7 @@
     "NYCU-MLLab/Con-RWKV",
     "Naixuuuu/RWKV-Moe",
     "Naomiusearch/RWKV-v7-amd",
+    "Nice0o0/dsh-RWKV-Mount",
     "Nice0o0/memopet",
     "Nice0o0/stateswap",
     "Nicholas022400701/RWKV-Muse",
