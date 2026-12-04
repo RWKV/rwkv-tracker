@@ -2,21 +2,21 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 51 · **Snapshot:** 2026-12-03T04:02:17.089004Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 51 · **Snapshot:** 2026-12-04T05:23:26.483854Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-04 | 5 | Strict Agent |
+| [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-04 | 1 | Agent-related project |
+| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-04 | 3 | Strict Agent |
 | [RWKV-AgenticLearning](https://github.com/Fantasia-Infinity/RWKV-AgenticLearning) | 2026-12-03 | 0 | Research Agent and evaluation |
 | [nexus](https://github.com/krfenz/nexus) | 2026-12-02 | 1 | Agent-related project |
-| [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-02 | 1 | Agent-related project |
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-01 | 5 | Strict Agent |
 | [noesis](https://github.com/Vaniell0/noesis) | 2026-11-28 | 4 | Agent boundary project |
 | [memopet](https://github.com/Nice0o0/memopet) | 2026-11-28 | 0 | Agent companion application |
 | [stateswap](https://github.com/Nice0o0/stateswap) | 2026-11-28 | 1 | Agent persona and state infrastructure |
-| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-11-28 | 3 | Strict Agent |
 | [RWKV-SearchReader](https://github.com/w1c2j3/RWKV-SearchReader) | 2026-11-19 | 2 | Agent-related research assistant |
 | [RWKV-ECRA](https://github.com/ehooon/RWKV-ECRA) | 2026-11-12 | 7 | Strict Agent |
-| [RWKV-Agent](https://github.com/No-22-Github/RWKV-Agent) | 2026-11-03 | 4 | Strict Agent |
+| [RWKV-Agent](https://github.com/No-22-Github/RWKV-Agent) | 2026-11-03 | 5 | Strict Agent |
 | [RWKV-LH](https://github.com/rwkv-rs/RWKV-LH) | 2026-11-03 | 4 | Strict Agent |
 | [rwkv-agent](https://github.com/123123213weqw/rwkv-agent) | 2026-11-01 | 9 | Strict Agent |
 | [HTMLNLM](https://github.com/ConsciousNode/HTMLNLM) | 2026-10-29 | 2 | Agent companion research |
