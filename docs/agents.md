@@ -2,11 +2,11 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 51 · **Snapshot:** 2026-12-04T05:23:26.483854Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 51 · **Snapshot:** 2026-12-05T13:30:59.270002Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-04 | 5 | Strict Agent |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-05 | 5 | Strict Agent |
 | [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-04 | 1 | Agent-related project |
 | [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-04 | 3 | Strict Agent |
 | [RWKV-AgenticLearning](https://github.com/Fantasia-Infinity/RWKV-AgenticLearning) | 2026-12-03 | 0 | Research Agent and evaluation |
