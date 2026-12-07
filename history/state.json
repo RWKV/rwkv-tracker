@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-05T13:30:59.270002Z",
+  "last_success_started_at": "2026-12-07T15:49:03.338761Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -121,7 +121,6 @@
     "CrossPr0duct/RWKVFile",
     "Dan-wanna-M/rwkv-tensorrt",
     "Dappit-io/birdsnest",
-    "DavidCaastro/redukt",
     "DaxYang-03/RWKV-Vela",
     "DaxYang-03/RWKV_High_Concurrency",
     "DeepJH/State_Tuning_Tutorial_For_RWKV",
@@ -174,6 +173,7 @@
     "Hobbes-Le-Chat/RWKV_v5_rocm",
     "IanPTan/simple-rwkv-text-embedding",
     "ItlaStudent/FluencyLLM",
+    "Ivan-Kucherov/RWKV7-Extended",
     "JRBonilla/RWKV-MedSAM2",
     "JSchoreels/anki-rwkv",
     "JacquesGariepy/engrammics",
@@ -262,6 +262,7 @@
     "NYCU-MLLab/Con-RWKV",
     "Naixuuuu/RWKV-Moe",
     "Naomiusearch/RWKV-v7-amd",
+    "Nice0o0/RWKV-Infer4CUDA",
     "Nice0o0/dsh-RWKV-Mount",
     "Nice0o0/memopet",
     "Nice0o0/stateswap",

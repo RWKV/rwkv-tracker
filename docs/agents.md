@@ -2,13 +2,16 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 51 · **Snapshot:** 2026-12-05T13:30:59.270002Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 54 · **Snapshot:** 2026-12-07T15:49:03.338761Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-05 | 5 | Strict Agent |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-07 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-07 | 5 | Agent-related project |
+| [interpctl](https://github.com/kdubovikov/interpctl) | 2026-12-07 | 0 | Agent-related project |
+| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-07 | 3 | Strict Agent |
+| [rwkv-pi](https://github.com/w1c2j3/rwkv-pi) | 2026-12-06 | 0 | Agent-related project |
 | [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-04 | 1 | Agent-related project |
-| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-04 | 3 | Strict Agent |
 | [RWKV-AgenticLearning](https://github.com/Fantasia-Infinity/RWKV-AgenticLearning) | 2026-12-03 | 0 | Research Agent and evaluation |
 | [nexus](https://github.com/krfenz/nexus) | 2026-12-02 | 1 | Agent-related project |
 | [noesis](https://github.com/Vaniell0/noesis) | 2026-11-28 | 4 | Agent boundary project |
