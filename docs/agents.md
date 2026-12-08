@@ -2,14 +2,14 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 54 · **Snapshot:** 2026-12-07T15:49:03.338761Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 54 · **Snapshot:** 2026-12-08T15:43:05.907962Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-07 | 5 | Strict Agent |
-| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-07 | 5 | Agent-related project |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-08 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-08 | 5 | Agent-related project |
+| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-08 | 3 | Strict Agent |
 | [interpctl](https://github.com/kdubovikov/interpctl) | 2026-12-07 | 0 | Agent-related project |
-| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-07 | 3 | Strict Agent |
 | [rwkv-pi](https://github.com/w1c2j3/rwkv-pi) | 2026-12-06 | 0 | Agent-related project |
 | [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-04 | 1 | Agent-related project |
 | [RWKV-AgenticLearning](https://github.com/Fantasia-Infinity/RWKV-AgenticLearning) | 2026-12-03 | 0 | Research Agent and evaluation |
@@ -44,7 +44,7 @@ All projects from the RWKV agent catalog, ordered by catalog update time.
 | [state-model-interface](https://github.com/aabbdev/state-model-interface) | 2026-08-22 | 1 | Agent interface infrastructure |
 | [RWKV-Scout](https://github.com/rwkv-rs/RWKV-Scout) | 2026-08-21 | 2 | Strict Agent |
 | [PetRWKV](https://github.com/rainrainrainbow/PetRWKV) | 2026-08-16 | 0 | Experimental companion Agent |
-| [rwkv-skills](https://github.com/rwkv-rs/rwkv-skills) | 2026-08-09 | 8 | Agent evaluation infrastructure |
+| [rwkv-skills](https://github.com/rwkv-rs/rwkv-skills) | 2026-08-09 | 9 | Agent evaluation infrastructure |
 | [rwkv-agent-demo](https://github.com/123123213weqw/rwkv-agent-demo) | 2026-07-24 | 3 | Agent architecture demo |
 | [browsecomp-plus-eval](https://github.com/rwkv-rs/browsecomp-plus-eval) | 2026-07-21 | 1 | Agent benchmark |
 | [primitive-bench](https://github.com/marty1885/primitive-bench) | 2026-07-18 | 3 | Agent benchmark |

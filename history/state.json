@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-07T15:49:03.338761Z",
+  "last_success_started_at": "2026-12-08T15:43:05.907962Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -659,6 +659,7 @@
     "homjay/RWKV-based-Channel-Estimation",
     "hongweifei/rwkv-system1",
     "hongweifei/rwkv8-anima",
+    "hongweifei/rwkv8-pixel",
     "howard-hou/EmbeddingRWKV",
     "howard-hou/RWKV-R1",
     "howard-hou/RWKV-SFT",
@@ -703,6 +704,7 @@
     "kamuyix/RWKV-VIO",
     "karim-aloulou/Espitchatbot-RASA-RAVEN",
     "karol-t-wilk/rwkv-ray-server",
+    "karpev98/metal-ssm",
     "kazukingh01/kkRWKV",
     "ken2129/RwkvCompress_with_FlashGMM",
     "kernel4632/DEQ-RWKV",
