@@ -1,4 +1,3 @@
-{"counts": {"agent": 0, "change": 0, "commit": 114, "model": 1, "paper": 0, "repository": 4}, "date": "2026-11-09"}
 {"counts": {"agent": 0, "change": 0, "commit": 185, "model": 0, "paper": 1, "repository": 4}, "date": "2026-11-10"}
 {"counts": {"agent": 0, "change": 414, "commit": 168, "model": 2, "paper": 0, "repository": 3}, "date": "2026-11-11"}
 {"counts": {"agent": 1, "change": 417, "commit": 114, "model": 0, "paper": 1, "repository": 15}, "date": "2026-11-12"}
@@ -8,7 +7,7 @@
 {"counts": {"agent": 0, "change": 423, "commit": 67, "model": 1, "paper": 0, "repository": 3}, "date": "2026-11-16"}
 {"counts": {"agent": 0, "change": 358, "commit": 162, "model": 0, "paper": 0, "repository": 2}, "date": "2026-11-17"}
 {"counts": {"agent": 0, "change": 402, "commit": 155, "model": 1, "paper": 0, "repository": 1}, "date": "2026-11-18"}
-{"counts": {"agent": 1, "change": 398, "commit": 121, "model": 1, "paper": 0, "repository": 7}, "date": "2026-11-19"}
+{"counts": {"agent": 1, "change": 398, "commit": 121, "model": 1, "paper": 0, "repository": 6}, "date": "2026-11-19"}
 {"counts": {"agent": 0, "change": 392, "commit": 152, "model": 1, "paper": 0, "repository": 2}, "date": "2026-11-20"}
 {"counts": {"agent": 0, "change": 425, "commit": 200, "model": 2, "paper": 0, "repository": 8}, "date": "2026-11-21"}
 {"counts": {"agent": 0, "change": 400, "commit": 153, "model": 0, "paper": 0, "repository": 2}, "date": "2026-11-22"}
@@ -20,11 +19,12 @@
 {"counts": {"agent": 3, "change": 422, "commit": 127, "model": 0, "paper": 0, "repository": 3}, "date": "2026-11-28"}
 {"counts": {"agent": 0, "change": 448, "commit": 150, "model": 0, "paper": 0, "repository": 3}, "date": "2026-11-29"}
 {"counts": {"agent": 0, "change": 429, "commit": 164, "model": 1, "paper": 1, "repository": 1}, "date": "2026-11-30"}
-{"counts": {"agent": 0, "change": 0, "commit": 150, "model": 13, "paper": 0, "repository": 7}, "date": "2026-12-01"}
-{"counts": {"agent": 1, "change": 0, "commit": 300, "model": 1, "paper": 0, "repository": 4}, "date": "2026-12-02"}
-{"counts": {"agent": 1, "change": 507, "commit": 257, "model": 3, "paper": 1, "repository": 12}, "date": "2026-12-03"}
-{"counts": {"agent": 1, "change": 392, "commit": 250, "model": 1, "paper": 0, "repository": 7}, "date": "2026-12-04"}
+{"counts": {"agent": 0, "change": 0, "commit": 150, "model": 13, "paper": 0, "repository": 6}, "date": "2026-12-01"}
+{"counts": {"agent": 1, "change": 0, "commit": 302, "model": 1, "paper": 0, "repository": 4}, "date": "2026-12-02"}
+{"counts": {"agent": 1, "change": 507, "commit": 257, "model": 3, "paper": 1, "repository": 11}, "date": "2026-12-03"}
+{"counts": {"agent": 1, "change": 392, "commit": 250, "model": 1, "paper": 0, "repository": 6}, "date": "2026-12-04"}
 {"counts": {"agent": 0, "change": 440, "commit": 159, "model": 0, "paper": 0, "repository": 3}, "date": "2026-12-05"}
-{"counts": {"agent": 1, "change": 0, "commit": 159, "model": 1, "paper": 0, "repository": 4}, "date": "2026-12-06"}
-{"counts": {"agent": 1, "change": 484, "commit": 107, "model": 2, "paper": 0, "repository": 9}, "date": "2026-12-07"}
-{"counts": {"agent": 3, "change": 426, "commit": 86, "model": 3, "paper": 0, "repository": 12}, "date": "2026-12-08"}
+{"counts": {"agent": 0, "change": 0, "commit": 159, "model": 1, "paper": 0, "repository": 4}, "date": "2026-12-06"}
+{"counts": {"agent": 1, "change": 484, "commit": 108, "model": 2, "paper": 0, "repository": 7}, "date": "2026-12-07"}
+{"counts": {"agent": 1, "change": 426, "commit": 120, "model": 2, "paper": 0, "repository": 6}, "date": "2026-12-08"}
+{"counts": {"agent": 4, "change": 389, "commit": 120, "model": 3, "paper": 0, "repository": 17}, "date": "2026-12-09"}

@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-08T15:43:05.907962Z",
+  "last_success_started_at": "2026-12-09T18:06:15.284332Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -977,6 +977,7 @@
     "wonkyoc/RWKV-Lite",
     "wozeparrot/tinyrwkv",
     "wuyifujia/SAH-RWKV",
+    "wuying758/Solfeggio-RWKV",
     "xTimeCrystal/Muon-RMS-Norm",
     "xiaocaojimmy/rwkv-agc",
     "xiaoiecc/qkv-rosa-fast-exact-backward",
