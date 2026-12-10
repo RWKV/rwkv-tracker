@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-09T18:06:15.284332Z",
+  "last_success_started_at": "2026-12-10T19:55:29.002960Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -75,6 +75,7 @@
     "AnEntrypoint/streamtts",
     "AnshulRanjan2004/MicroRWKV",
     "ArEnSc/Production-RWKV",
+    "Arch-Yuki/SG-RWKV",
     "AryanJ-afk/RWKV",
     "Aster-amellus/rwkv_rs",
     "Atome-FE/llama-node",
@@ -453,7 +454,6 @@
     "YuChuXi/MoZi-RWKV",
     "YuChuXi/RWKVTuber",
     "YuanMW/RWKV4Rec",
-    "Yuchen1105/SG-RWKV",
     "YueyueZhu/SegRWKV",
     "Yusfiana/MIDI-RWKV",
     "ZDP-Q/RWKV-Factory",
@@ -682,6 +682,7 @@
     "inkamrais-hub/rwkv--",
     "ipanseikamisama/RWKV-Agent-Extender",
     "ismail-you/rwkvno",
+    "itsrainingmani/rwkv-srs-ts",
     "jackd/keras-rwkv",
     "jambestwick/Vision-RWKV-demo",
     "jbdjndb/RWKVHSI",
