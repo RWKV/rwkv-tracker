@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-10T19:55:29.002960Z",
+  "last_success_started_at": "2026-12-11T21:06:29.148944Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -486,6 +486,7 @@
     "alqurri/RWKVSegDiT",
     "alqurri/rwkv",
     "amazcuter/rwkv7-multistate-memory",
+    "amirnasirak/U-RWKV-AK",
     "ancorasir/DecisionRWKV",
     "andvid72/Tensor-RWKV",
     "anshkumar/rwkv_tilelang",
@@ -606,6 +607,7 @@
     "diegovalsesia/linerwkv",
     "diggerdu/AudioRWKV",
     "diggerdu/rwkv-long-range-arena",
+    "dnhkng/platos-key-rwkv-poc",
     "doantrongthai/rwkv-flood",
     "donomii/go-rwkv.cpp",
     "dorucioclea/LocalAIPlatform",
@@ -869,6 +871,7 @@
     "saran-gangster/rwkv-tokenizer-C",
     "seasonjs/rwkv",
     "seitzquest/RavenWhisperer",
+    "senjyuuroku/rwkv-fukibi",
     "seung7361/RWKV-Pytorch",
     "shahzeb-jadoon/neuromorphic-vision-rwkv",
     "shakhsm123/triton-kernels-practical-adventure",

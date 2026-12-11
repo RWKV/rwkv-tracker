@@ -2,13 +2,13 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 151 · **Snapshot:** 2026-12-10T19:55:29.002960Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 151 · **Snapshot:** 2026-12-11T21:06:29.148944Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
 | [Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling](https://arxiv.org/abs/2612.05460) | 2026-12-03 | 2026-12-09 | Jiaquan Zhang, Yunbo Long, Pengze Li et al. |
 | [When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models](https://arxiv.org/abs/2611.40596) | 2026-11-30 | 2026-11-30 | Core Francisco Park, Fuming Yang |
-| [TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images](https://arxiv.org/abs/2611.33940) | 2026-11-25 | 2026-11-25 | Ying Jiang, Juntao Jiang, Linxuan Fan et al. |
+| [TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images](https://arxiv.org/abs/2611.33940) | 2026-11-25 | 2026-12-10 | Ying Jiang, Juntao Jiang, Linxuan Fan et al. |
 | [PestWeave: Linking Semantic Modeling and Evidence-Guided Text Modulation through Visual Prototypes for Fine-Grained Pest Learning](https://arxiv.org/abs/2611.30796) | 2026-11-23 | 2026-11-23 | Xueheng Li, Yu Wang, Yuxiang Shen et al. |
 | [MusicRWKV: A Multimodal RWKV Framework for Music Representation Learning](https://arxiv.org/abs/2611.16718) | 2026-11-12 | 2026-11-12 | Terry Tan |
 | [DAPointRWKV: Domain Adaptive Vision RWKV for Point Cloud Completion](https://arxiv.org/abs/2611.10353) | 2026-11-07 | 2026-11-07 | Yinghui Li, Qianyu Zhou, Hao Yang et al. |

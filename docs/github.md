@@ -2,57 +2,68 @@
 
 All non-fork GitHub repositories matching `rwkv`, ordered by repository update time.
 
-**Records:** 1,050 · **Snapshot:** 2026-12-10T19:55:29.002960Z · **[Source](https://github.com/search?o=desc&p=1&q=rwkv&s=updated&type=Repositories)**
+**Records:** 1,053 · **Snapshot:** 2026-12-11T21:06:29.148944Z · **[Source](https://github.com/search?o=desc&p=1&q=rwkv&s=updated&type=Repositories)**
 
 | Project | Updated | Stars | Forks | Language |
 |---|---|---|---|---|
+| [dnhkng/platos-key-rwkv-poc](https://github.com/dnhkng/platos-key-rwkv-poc) | 2026-12-11 | 1 | 0 | Python |
+| [amirnasirak/U-RWKV-AK](https://github.com/amirnasirak/U-RWKV-AK) | 2026-12-11 | 0 | 0 | Python |
+| [josStorer/RWKV-Runner](https://github.com/josStorer/RWKV-Runner) | 2026-12-11 | 6,507 | 594 | TypeScript |
+| [JSchoreels/anki-rwkv](https://github.com/JSchoreels/anki-rwkv) | 2026-12-11 | 36 | 5 | Python |
+| [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 2026-12-11 | 71,770 | 8266 | Python |
+| [RWKV-Vibe/rwkv-vibe-code](https://github.com/RWKV-Vibe/rwkv-vibe-code) | 2026-12-11 | 3 | 0 | TypeScript |
+| [RWKV-Vibe/rwkv_lightning](https://github.com/RWKV-Vibe/rwkv_lightning) | 2026-12-11 | 37 | 10 | Python |
+| [BlinkDL/Albatross](https://github.com/BlinkDL/Albatross) | 2026-12-11 | 141 | 29 | Cuda |
+| [RWKV-APP/RWKV_APP](https://github.com/RWKV-APP/RWKV_APP) | 2026-12-11 | 138 | 15 | Dart |
+| [jmwang0117/OccRWKV](https://github.com/jmwang0117/OccRWKV) | 2026-12-11 | 72 | 9 | Python |
+| [hithqd/PointRWKV](https://github.com/hithqd/PointRWKV) | 2026-12-11 | 75 | 9 | Python |
+| [OpenGVLab/Vision-RWKV](https://github.com/OpenGVLab/Vision-RWKV) | 2026-12-11 | 559 | 23 | Python |
+| [Joluck/RWKV-PEFT](https://github.com/Joluck/RWKV-PEFT) | 2026-12-11 | 186 | 47 | Python |
+| [BlinkDL/RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | 2026-12-11 | 14,805 | 1025 | Python |
+| [cryscan/eloise](https://github.com/cryscan/eloise) | 2026-12-11 | 78 | 12 | Python |
+| [BlinkDL/ChatRWKV](https://github.com/BlinkDL/ChatRWKV) | 2026-12-11 | 9,474 | 682 | Python |
+| [xiaol/wkvm](https://github.com/xiaol/wkvm) | 2026-12-11 | 356 | 14 | Python |
+| [Pangu-Immortal/MagicWX](https://github.com/Pangu-Immortal/MagicWX) | 2026-12-11 | 870 | 364 | Kotlin |
+| [zhaoyilun/rwkv8-rk3588-npu](https://github.com/zhaoyilun/rwkv8-rk3588-npu) | 2026-12-11 | 1 | 0 | C++ |
+| [Nice0o0/RWKV-Infer4CUDA](https://github.com/Nice0o0/RWKV-Infer4CUDA) | 2026-12-11 | 0 | 0 | C++ |
+| [HSI-Lab/Hi-RWKV](https://github.com/HSI-Lab/Hi-RWKV) | 2026-12-11 | 16 | 0 | Python |
+| [BlinkDL/AI-Writer](https://github.com/BlinkDL/AI-Writer) | 2026-12-11 | 3,949 | 565 | Python |
+| [senjyuuroku/rwkv-fukibi](https://github.com/senjyuuroku/rwkv-fukibi) | 2026-12-11 | 0 | 0 | Python |
+| [Alic-Li/rwkv_lightning_cuda](https://github.com/Alic-Li/rwkv_lightning_cuda) | 2026-12-11 | 17 | 5 | C++ |
+| [wenda-LLM/wenda](https://github.com/wenda-LLM/wenda) | 2026-12-11 | 6,127 | 780 | JavaScript |
+| [shengxia/RWKV_Role_Playing](https://github.com/shengxia/RWKV_Role_Playing) | 2026-12-11 | 247 | 25 | Python |
+| [MollySophia/rwkv-mobile](https://github.com/MollySophia/rwkv-mobile) | 2026-12-11 | 103 | 11 | C++ |
 | [nameoverflow/juxu](https://github.com/nameoverflow/juxu) | 2026-12-10 | 4 | 1 | JavaScript |
 | [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) | 2026-12-10 | 2,086 | 190 | C |
-| [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 2026-12-10 | 71,772 | 8267 | Python |
-| [BlinkDL/RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | 2026-12-10 | 14,808 | 1026 | Python |
 | [Dappit-io/birdsnest](https://github.com/Dappit-io/birdsnest) | 2026-12-10 | 19 | 3 | Python |
 | [ziq-ao/DNA4-RWKV](https://github.com/ziq-ao/DNA4-RWKV) | 2026-12-10 | 3 | 0 | Python |
 | [zaguk/RWKV4Anki](https://github.com/zaguk/RWKV4Anki) | 2026-12-10 | 139 | 7 | Python |
 | [v3ucn/RWKV_3B_7B_Webui_GPT-SoVITS](https://github.com/v3ucn/RWKV_3B_7B_Webui_GPT-SoVITS) | 2026-12-10 | 63 | 8 | Python |
-| [BlinkDL/AI-Writer](https://github.com/BlinkDL/AI-Writer) | 2026-12-10 | 3,949 | 565 | Python |
-| [josStorer/RWKV-Runner](https://github.com/josStorer/RWKV-Runner) | 2026-12-10 | 6,505 | 594 | TypeScript |
 | [itsrainingmani/rwkv-srs-ts](https://github.com/itsrainingmani/rwkv-srs-ts) | 2026-12-10 | 0 | 0 | TypeScript |
-| [datawhalechina/llms-from-scratch-cn](https://github.com/datawhalechina/llms-from-scratch-cn) | 2026-12-10 | 4,491 | 617 | Jupyter Notebook |
-| [Pangu-Immortal/MagicWX](https://github.com/Pangu-Immortal/MagicWX) | 2026-12-09 | 869 | 364 | Kotlin |
-| [BlinkDL/ChatRWKV](https://github.com/BlinkDL/ChatRWKV) | 2026-12-09 | 9,475 | 682 | Python |
-| [xiaol/wkvm](https://github.com/xiaol/wkvm) | 2026-12-09 | 357 | 14 | Python |
+| [datawhalechina/llms-from-scratch-cn](https://github.com/datawhalechina/llms-from-scratch-cn) | 2026-12-10 | 4,491 | 616 | Jupyter Notebook |
 | [LeiJ-USTB/TopoRWKV](https://github.com/LeiJ-USTB/TopoRWKV) | 2026-12-09 | 1 | 0 | Python |
 | [wuying758/Solfeggio-RWKV](https://github.com/wuying758/Solfeggio-RWKV) | 2026-12-09 | 0 | 0 | Python |
-| [JSchoreels/anki-rwkv](https://github.com/JSchoreels/anki-rwkv) | 2026-12-09 | 34 | 5 | Python |
 | [backy-1/RWKVSR](https://github.com/backy-1/RWKVSR) | 2026-12-09 | 7 | 0 | Python |
 | [OpenMOSE/RWKV-Infer-Next](https://github.com/OpenMOSE/RWKV-Infer-Next) | 2026-12-09 | 4 | 0 | Python |
 | [BBuf/RWKV-World-HF-Tokenizer](https://github.com/BBuf/RWKV-World-HF-Tokenizer) | 2026-12-09 | 34 | 5 | Python |
 | [BBuf/flash-rwkv](https://github.com/BBuf/flash-rwkv) | 2026-12-09 | 32 | 2 | Python |
 | [karpev98/metal-ssm](https://github.com/karpev98/metal-ssm) | 2026-12-08 | 0 | 0 | Python |
-| [Alic-Li/rwkv_lightning_cuda](https://github.com/Alic-Li/rwkv_lightning_cuda) | 2026-12-08 | 17 | 5 | Cuda |
 | [hongweifei/rwkv8-pixel](https://github.com/hongweifei/rwkv8-pixel) | 2026-12-08 | 0 | 0 | Python |
-| [hithqd/PointRWKV](https://github.com/hithqd/PointRWKV) | 2026-12-08 | 76 | 10 | Python |
 | [rwkv-rs/rwkv-skills](https://github.com/rwkv-rs/rwkv-skills) | 2026-12-08 | 9 | 3 | Python |
 | [Ivan-Kucherov/RWKV7-Extended](https://github.com/Ivan-Kucherov/RWKV7-Extended) | 2026-12-07 | 0 | 0 | Python |
 | [rwkv-org/finetune-rwkv](https://github.com/rwkv-org/finetune-rwkv) | 2026-12-07 | 0 | 0 | Python |
 | [Yaziwel/Awesome-RWKV-in-Vision](https://github.com/Yaziwel/Awesome-RWKV-in-Vision) | 2026-12-07 | 248 | 6 | — |
 | [MollySophia/rwkv-qualcomm](https://github.com/MollySophia/rwkv-qualcomm) | 2026-12-07 | 102 | 7 | Python |
 | [LeoLin4258/rwkvcn-docs](https://github.com/LeoLin4258/rwkvcn-docs) | 2026-12-07 | 16 | 11 | MDX |
-| [open-spaced-repetition/srs-benchmark](https://github.com/open-spaced-repetition/srs-benchmark) | 2026-12-07 | 310 | 28 | Jupyter Notebook |
-| [wenda-LLM/wenda](https://github.com/wenda-LLM/wenda) | 2026-12-07 | 6,127 | 780 | JavaScript |
+| [open-spaced-repetition/srs-benchmark](https://github.com/open-spaced-repetition/srs-benchmark) | 2026-12-07 | 310 | 27 | Jupyter Notebook |
 | [eDurphy/QATNN-HFP](https://github.com/eDurphy/QATNN-HFP) | 2026-12-06 | 3 | 0 | — |
 | [Brain2nd/NeuronSpark](https://github.com/Brain2nd/NeuronSpark) | 2026-12-06 | 8 | 0 | Python |
 | [Jiayu-Xiong/AudioRWKV](https://github.com/Jiayu-Xiong/AudioRWKV) | 2026-12-06 | 7 | 0 | Python |
-| [RWKV-APP/RWKV_APP](https://github.com/RWKV-APP/RWKV_APP) | 2026-12-05 | 139 | 15 | Dart |
-| [Nice0o0/RWKV-Infer4CUDA](https://github.com/Nice0o0/RWKV-Infer4CUDA) | 2026-12-05 | 0 | 0 | C++ |
 | [mel0k1/Noxl](https://github.com/mel0k1/Noxl) | 2026-12-05 | 0 | 0 | Python |
 | [AGENDD/RWKV-SpeechChat](https://github.com/AGENDD/RWKV-SpeechChat) | 2026-12-04 | 32 | 1 | Python |
 | [SunnyClaw-cx/SunnyNet](https://github.com/SunnyClaw-cx/SunnyNet) | 2026-12-04 | 17 | 1 | Python |
 | [rentacka/RWKV-Infer-Next_int4_ffn-g64](https://github.com/rentacka/RWKV-Infer-Next_int4_ffn-g64) | 2026-12-04 | 0 | 0 | Python |
-| [zhaoyilun/rwkv8-rk3588-npu](https://github.com/zhaoyilun/rwkv8-rk3588-npu) | 2026-12-04 | 0 | 0 | C++ |
-| [shengxia/RWKV_Role_Playing](https://github.com/shengxia/RWKV_Role_Playing) | 2026-12-04 | 248 | 25 | Python |
 | [veritaswiki/lectio](https://github.com/veritaswiki/lectio) | 2026-12-04 | 0 | 0 | TypeScript |
-| [BlinkDL/Albatross](https://github.com/BlinkDL/Albatross) | 2026-12-03 | 142 | 29 | Cuda |
 | [nameoverflow/juxu-core](https://github.com/nameoverflow/juxu-core) | 2026-12-03 | 0 | 0 | C |
 | [yujieteo/anki-rwkv-setup](https://github.com/yujieteo/anki-rwkv-setup) | 2026-12-03 | 1 | 0 | Python |
 | [hongweifei/rwkv8-anima](https://github.com/hongweifei/rwkv8-anima) | 2026-12-03 | 0 | 0 | Python |
@@ -76,7 +87,6 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [RWKV-Vibe/RWKV-LM-V7](https://github.com/RWKV-Vibe/RWKV-LM-V7) | 2026-11-30 | 64 | 15 | HIP |
 | [RWKV/RWKV-wiki](https://github.com/RWKV/RWKV-wiki) | 2026-11-29 | 39 | 11 | — |
 | [RWKV/rwkv.cpp](https://github.com/RWKV/rwkv.cpp) | 2026-11-29 | 1,592 | 131 | C++ |
-| [Joluck/RWKV-PEFT](https://github.com/Joluck/RWKV-PEFT) | 2026-11-29 | 187 | 47 | Python |
 | [Atome-FE/llama-node](https://github.com/Atome-FE/llama-node) | 2026-11-28 | 856 | 63 | Rust |
 | [Kaboomlolxd/SSD-RWKV-engine](https://github.com/Kaboomlolxd/SSD-RWKV-engine) | 2026-11-28 | 2 | 0 | Python |
 | [Monday0423/BSR-RWKV](https://github.com/Monday0423/BSR-RWKV) | 2026-11-28 | 0 | 0 | — |
@@ -113,7 +123,6 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [uncoalesced/parentheses](https://github.com/uncoalesced/parentheses) | 2026-11-21 | 2 | 1 | Python |
 | [Jellyfish042/RWKV_Othello](https://github.com/Jellyfish042/RWKV_Othello) | 2026-11-21 | 45 | 3 | Python |
 | [Yaziwel/Restore-RWKV](https://github.com/Yaziwel/Restore-RWKV) | 2026-11-21 | 144 | 9 | Python |
-| [OpenGVLab/Vision-RWKV](https://github.com/OpenGVLab/Vision-RWKV) | 2026-11-21 | 560 | 23 | Python |
 | [howard-hou/VisualRWKV](https://github.com/howard-hou/VisualRWKV) | 2026-11-21 | 247 | 19 | Python |
 | [FZU-N/URWKV](https://github.com/FZU-N/URWKV) | 2026-11-21 | 39 | 2 | Python |
 | [QuasoZN/RWKV-MIL](https://github.com/QuasoZN/RWKV-MIL) | 2026-11-21 | 0 | 0 | — |
@@ -121,14 +130,12 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [cryscan/web-rwkv](https://github.com/cryscan/web-rwkv) | 2026-11-20 | 361 | 36 | Rust |
 | [harrisonvanderbyl/rwkv-cpp-accelerated](https://github.com/harrisonvanderbyl/rwkv-cpp-accelerated) | 2026-11-19 | 313 | 20 | C++ |
 | [tpoisonooo/llama.onnx](https://github.com/tpoisonooo/llama.onnx) | 2026-11-19 | 366 | 29 | Python |
-| [jmwang0117/OccRWKV](https://github.com/jmwang0117/OccRWKV) | 2026-11-19 | 73 | 10 | Python |
 | [chenqi2013/RWKVBuddy](https://github.com/chenqi2013/RWKVBuddy) | 2026-11-19 | 0 | 0 | JavaScript |
 | [Open-Superintelligence-Lab/linear-attention-ssm-recall](https://github.com/Open-Superintelligence-Lab/linear-attention-ssm-recall) | 2026-11-18 | 0 | 2 | Python |
 | [diegovalsesia/linerwkv](https://github.com/diegovalsesia/linerwkv) | 2026-11-17 | 14 | 1 | Python |
 | [cryscan/web-rwkv-py](https://github.com/cryscan/web-rwkv-py) | 2026-11-17 | 9 | 7 | Rust |
 | [No-22-Github/dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-11-16 | 3 | 2 | TypeScript |
 | [zhaojiangshan2010/RWKV-SELA](https://github.com/zhaojiangshan2010/RWKV-SELA) | 2026-11-16 | 1 | 0 | Python |
-| [RWKV-Vibe/rwkv_lightning](https://github.com/RWKV-Vibe/rwkv_lightning) | 2026-11-16 | 38 | 10 | Python |
 | [Pedrubik2000/anki-rwkv-forecast](https://github.com/Pedrubik2000/anki-rwkv-forecast) | 2026-11-15 | 1 | 1 | Python |
 | [tanjiarui/music-rwkv](https://github.com/tanjiarui/music-rwkv) | 2026-11-15 | 0 | 0 | Cuda |
 | [RafaelUI/rwkv-quant](https://github.com/RafaelUI/rwkv-quant) | 2026-11-14 | 3 | 0 | Python |
@@ -144,7 +151,6 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [AUXStar/RWKV-Server](https://github.com/AUXStar/RWKV-Server) | 2026-11-12 | 16 | 0 | Python |
 | [RodkinIvan/recurrent-armt](https://github.com/RodkinIvan/recurrent-armt) | 2026-11-12 | 0 | 0 | Python |
 | [LuckySongXiao/RWKV-Learning-Materials](https://github.com/LuckySongXiao/RWKV-Learning-Materials) | 2026-11-12 | 1 | 0 | JavaScript |
-| [MollySophia/rwkv-mobile](https://github.com/MollySophia/rwkv-mobile) | 2026-11-12 | 102 | 11 | C++ |
 | [camenduru/rwkv-music-hf](https://github.com/camenduru/rwkv-music-hf) | 2026-11-12 | 2 | 0 | Python |
 | [xun082/rwkv-vibe-code-desktop](https://github.com/xun082/rwkv-vibe-code-desktop) | 2026-11-12 | 0 | 0 | Rust |
 | [Vaniell0/noesis](https://github.com/Vaniell0/noesis) | 2026-11-12 | 4 | 1 | Python |
@@ -269,7 +275,6 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [kimberlyth43/rwkv-router](https://github.com/kimberlyth43/rwkv-router) | 2026-10-14 | 0 | 0 | Rust |
 | [indivisible-receivedpronunciation624/dspy-lm-auth](https://github.com/indivisible-receivedpronunciation624/dspy-lm-auth) | 2026-10-14 | 0 | 0 | Python |
 | [Tnhn07/modded-nanogpt](https://github.com/Tnhn07/modded-nanogpt) | 2026-10-14 | 2 | 0 | Python |
-| [RWKV-Vibe/rwkv-vibe-code](https://github.com/RWKV-Vibe/rwkv-vibe-code) | 2026-10-14 | 4 | 0 | TypeScript |
 | [RWKV-APP/flutter_roleplay](https://github.com/RWKV-APP/flutter_roleplay) | 2026-10-13 | 1 | 1 | Dart |
 | [Readyandwaiting-launchingsite438/Visual-Enhancement](https://github.com/Readyandwaiting-launchingsite438/Visual-Enhancement) | 2026-10-13 | 0 | 0 | — |
 | [mrizky214/task-runner-1771921051-1](https://github.com/mrizky214/task-runner-1771921051-1) | 2026-10-13 | 0 | 0 | Go |
@@ -305,7 +310,6 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [Alic-Li/RWKV-Theseus](https://github.com/Alic-Li/RWKV-Theseus) | 2026-09-30 | 1 | 0 | Python |
 | [xun082/rwkv-parallel-tone](https://github.com/xun082/rwkv-parallel-tone) | 2026-09-30 | 1 | 0 | TypeScript |
 | [tianshu48/tianshu-rwkv](https://github.com/tianshu48/tianshu-rwkv) | 2026-09-29 | 0 | 0 | — |
-| [HSI-Lab/Hi-RWKV](https://github.com/HSI-Lab/Hi-RWKV) | 2026-09-28 | 15 | 0 | Python |
 | [xiaol/Gut-RWKV-Jev-laya](https://github.com/xiaol/Gut-RWKV-Jev-laya) | 2026-09-28 | 1 | 1 | Python |
 | [xiaol/RWKV-Long-ROSA](https://github.com/xiaol/RWKV-Long-ROSA) | 2026-09-28 | 0 | 0 | Python |
 | [uavdet/RWKVDet](https://github.com/uavdet/RWKVDet) | 2026-09-28 | 0 | 0 | — |
@@ -346,7 +350,6 @@ All non-fork GitHub repositories matching `rwkv`, ordered by repository update t
 | [xywhsoft/xLeaves-Benchmark](https://github.com/xywhsoft/xLeaves-Benchmark) | 2026-09-11 | 0 | 0 | HTML |
 | [yynil/long_long_agent](https://github.com/yynil/long_long_agent) | 2026-09-11 | 0 | 0 | Python |
 | [9terry-student/RWKV](https://github.com/9terry-student/RWKV) | 2026-09-10 | 0 | 0 | Jupyter Notebook |
-| [cryscan/eloise](https://github.com/cryscan/eloise) | 2026-09-10 | 79 | 12 | Python |
 | [marty1885/ttWKV7](https://github.com/marty1885/ttWKV7) | 2026-09-10 | 3 | 0 | C++ |
 | [hamzaplojovic/godel-rwkv](https://github.com/hamzaplojovic/godel-rwkv) | 2026-09-09 | 0 | 0 | Python |
 | [ZHWB128128/RWKV8-Julia](https://github.com/ZHWB128128/RWKV8-Julia) | 2026-09-09 | 0 | 0 | Julia |
