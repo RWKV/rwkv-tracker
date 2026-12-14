@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-12T19:53:20.360880Z",
+  "last_success_started_at": "2026-12-14T21:15:36.363120Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -312,6 +312,7 @@
     "Pedrubik2000/anki-rwkv-forecast",
     "Pedrubik2000/kuma3-skins",
     "Pedrubik2000/kuma3-skins-catalog",
+    "Pen-NineCat/PolarRWKV",
     "PolyUDavid/model2RWKV_BatteryMODEL",
     "Prunoideae/rwkv-contrib",
     "Prunoideae/rwkv_umap",
@@ -978,6 +979,7 @@
     "wenh18/RwkvEval",
     "wenyangzz/highorder-rwkv",
     "werruww/RWKV",
+    "win10ogod/RWKV-Arena",
     "wonkyoc/RWKV-Lite",
     "wozeparrot/tinyrwkv",
     "wuyifujia/SAH-RWKV",
