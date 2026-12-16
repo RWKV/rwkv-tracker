@@ -2,10 +2,11 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 151 · **Snapshot:** 2026-12-14T21:15:36.363120Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 152 · **Snapshot:** 2026-12-16T00:33:53.142761Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
+| [CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation](https://arxiv.org/abs/2612.22325) | 2026-12-14 | 2026-12-14 | Hanxu Zhang, Chen Jia, Hui Liu et al. |
 | [Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling](https://arxiv.org/abs/2612.05460) | 2026-12-03 | 2026-12-09 | Jiaquan Zhang, Yunbo Long, Pengze Li et al. |
 | [When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models](https://arxiv.org/abs/2611.40596) | 2026-11-30 | 2026-11-30 | Core Francisco Park, Fuming Yang |
 | [TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images](https://arxiv.org/abs/2611.33940) | 2026-11-25 | 2026-12-10 | Ying Jiang, Juntao Jiang, Linxuan Fan et al. |

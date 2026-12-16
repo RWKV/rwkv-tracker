@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-14T21:15:36.363120Z",
+  "last_success_started_at": "2026-12-16T00:33:53.142761Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -470,6 +470,8 @@
     "Zhou1237/PRCERWKV",
     "ZhuangtianXu/Decision-RWKV",
     "ZinCoin/Tree_Of_Thought_RWKV",
+    "a-rk-0n/arkon",
+    "a-rk-on/arkon",
     "aaa7654321/RWKV-Android-actions",
     "aabbdev/rosa",
     "aabbdev/rwkv-publisher",
@@ -868,6 +870,7 @@
     "rwkv-rs/torchtitan-rwkv-old",
     "sablin39/rwkv-infer",
     "samttoo22-MewCat/lala_rwkv_chatbot_2.0",
+    "sanjuhs/tiny-stories-silicon",
     "saran-gangster/rwkv-jax",
     "saran-gangster/rwkv-tokenizer-C",
     "seasonjs/rwkv",

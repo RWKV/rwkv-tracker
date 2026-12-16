@@ -2,15 +2,16 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 58 · **Snapshot:** 2026-12-14T21:15:36.363120Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 59 · **Snapshot:** 2026-12-16T00:33:53.142761Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-14 | 5 | Strict Agent |
-| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-14 | 5 | Agent-related project |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-15 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-15 | 5 | Agent-related project |
+| [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-15 | 1 | Agent-related project |
+| [neural-sym](https://github.com/GenildoNogueira/neural-sym) | 2026-12-15 | 0 | Agent-related project |
 | [gooserag-path-reranker](https://github.com/Shutong-Hou/gooserag-path-reranker) | 2026-12-14 | 0 | Agent-related project |
 | [rwkv-pi](https://github.com/w1c2j3/rwkv-pi) | 2026-12-14 | 0 | Agent-related project |
-| [neural-sym](https://github.com/GenildoNogueira/neural-sym) | 2026-12-13 | 0 | Agent-related project |
 | [moirai](https://github.com/skypepolus/moirai) | 2026-12-13 | 0 | Agent-related project |
 | [memopet](https://github.com/Nice0o0/memopet) | 2026-12-12 | 0 | Agent companion application |
 | [found-rl](https://github.com/ys-qu/found-rl) | 2026-12-12 | 10 | Agent-related project |
