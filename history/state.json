@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-16T00:33:53.142761Z",
+  "last_success_started_at": "2026-12-16T15:29:44.593140Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -263,6 +263,7 @@
     "NYCU-MLLab/Con-RWKV",
     "Naixuuuu/RWKV-Moe",
     "Naomiusearch/RWKV-v7-amd",
+    "Nice0o0/RWKV-Full-Duplex",
     "Nice0o0/RWKV-Infer4CUDA",
     "Nice0o0/dsh-RWKV-Mount",
     "Nice0o0/memopet",

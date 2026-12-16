@@ -2,7 +2,7 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 152 · **Snapshot:** 2026-12-16T00:33:53.142761Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 152 · **Snapshot:** 2026-12-16T15:29:44.593140Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
@@ -57,7 +57,7 @@ All papers matching the RWKV title/abstract query, ordered by first arXiv submis
 | [A method for detecting spatio-temporal correlation anomalies of WSN nodes based on topological information enhancement and time-frequency feature extraction](https://arxiv.org/abs/2601.11951) | 2026-01-17 | 2026-04-27 | Miao Ye, Ziheng Wang, Qiuxiang Jiang et al. |
 | [ROSA-Tuning: Enhancing Long-Context Modeling via Suffix Matching](https://arxiv.org/abs/2602.02499) | 2026-01-14 | 2026-02-04 | Yunao Zheng, Xiaojie Wang, Lei Ren et al. |
 | [EmbeddingRWKV: State-Centric Retrieval with Reusable States](https://arxiv.org/abs/2601.07861) | 2026-01-10 | 2026-01-10 | Haowen Hou, Jie Yang |
-| [MFC-RFNet: A Multi-scale Guided Rectified Flow Network for Radar Sequence Prediction](https://arxiv.org/abs/2601.03633) | 2026-01-07 | 2026-04-17 | Wenjie Luo, Chuanhu Deng, Chaorong Li et al. |
+| [MFC-RFNet: A Multi-scale Guided Rectified Flow Network for Radar Sequence Prediction](https://arxiv.org/abs/2601.03633) | 2026-01-07 | 2026-12-15 | Chuanhu Deng, Chaorong Li, Wenjie Luo et al. |
 | [HFRWKV: A High-Performance Fully On-Chip Hardware Accelerator for RWKV](https://arxiv.org/abs/2601.02135) | 2026-01-05 | 2026-01-05 | Liu Shijie, Zeng Zhenghao, Jiao Han et al. |
 | [SemanticBBV: A Semantic Signature for Cross-Program Knowledge Reuse in Microarchitecture Simulation](https://arxiv.org/abs/2512.10231) | 2025-12-11 | 2025-12-11 | Zhenguo Liu, Chengao Shi, Chen Ding et al. |
 | [Fourier-RWKV: A Multi-State Perception Network for Efficient Image Dehazing](https://arxiv.org/abs/2512.08161) | 2025-12-09 | 2026-02-14 | Lirong Zheng, Yanshan Li, Rui Yu et al. |

@@ -2,12 +2,15 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 59 · **Snapshot:** 2026-12-16T00:33:53.142761Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 61 · **Snapshot:** 2026-12-16T15:29:44.593140Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-15 | 5 | Strict Agent |
-| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-15 | 5 | Agent-related project |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-16 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-16 | 5 | Agent-related project |
+| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-16 | 3 | Strict Agent |
+| [AI-for-bilibili](https://github.com/downc301-hue/AI-for-bilibili) | 2026-12-16 | 0 | Agent-related project |
+| [RWKV-Full-Duplex](https://github.com/Nice0o0/RWKV-Full-Duplex) | 2026-12-16 | 0 | Agent-related project |
 | [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-15 | 1 | Agent-related project |
 | [neural-sym](https://github.com/GenildoNogueira/neural-sym) | 2026-12-15 | 0 | Agent-related project |
 | [gooserag-path-reranker](https://github.com/Shutong-Hou/gooserag-path-reranker) | 2026-12-14 | 0 | Agent-related project |
@@ -17,7 +20,6 @@ All projects from the RWKV agent catalog, ordered by catalog update time.
 | [found-rl](https://github.com/ys-qu/found-rl) | 2026-12-12 | 10 | Agent-related project |
 | [stateswap](https://github.com/Nice0o0/stateswap) | 2026-12-12 | 1 | Agent persona and state infrastructure |
 | [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-12 | 1 | Agent-related project |
-| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-08 | 3 | Strict Agent |
 | [interpctl](https://github.com/kdubovikov/interpctl) | 2026-12-07 | 0 | Agent-related project |
 | [RWKV-AgenticLearning](https://github.com/Fantasia-Infinity/RWKV-AgenticLearning) | 2026-12-03 | 0 | Research Agent and evaluation |
 | [nexus](https://github.com/krfenz/nexus) | 2026-12-02 | 1 | Agent-related project |
