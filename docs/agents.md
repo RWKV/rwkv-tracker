@@ -2,15 +2,15 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 61 · **Snapshot:** 2026-12-16T15:29:44.593140Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 61 · **Snapshot:** 2026-12-17T11:06:02.622690Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-16 | 5 | Strict Agent |
-| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-16 | 5 | Agent-related project |
-| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-16 | 3 | Strict Agent |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-17 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-17 | 5 | Agent-related project |
+| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-17 | 3 | Strict Agent |
 | [AI-for-bilibili](https://github.com/downc301-hue/AI-for-bilibili) | 2026-12-16 | 0 | Agent-related project |
-| [RWKV-Full-Duplex](https://github.com/Nice0o0/RWKV-Full-Duplex) | 2026-12-16 | 0 | Agent-related project |
+| [RWKV-Full-Duplex](https://github.com/Nice0o0/RWKV-Full-Duplex) | 2026-12-16 | 1 | Agent-related project |
 | [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-15 | 1 | Agent-related project |
 | [neural-sym](https://github.com/GenildoNogueira/neural-sym) | 2026-12-15 | 0 | Agent-related project |
 | [gooserag-path-reranker](https://github.com/Shutong-Hou/gooserag-path-reranker) | 2026-12-14 | 0 | Agent-related project |

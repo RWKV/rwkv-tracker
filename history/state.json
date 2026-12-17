@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-16T15:29:44.593140Z",
+  "last_success_started_at": "2026-12-17T11:06:02.622690Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -471,7 +471,6 @@
     "Zhou1237/PRCERWKV",
     "ZhuangtianXu/Decision-RWKV",
     "ZinCoin/Tree_Of_Thought_RWKV",
-    "a-rk-0n/arkon",
     "a-rk-on/arkon",
     "aaa7654321/RWKV-Android-actions",
     "aabbdev/rosa",
@@ -942,6 +941,7 @@
     "trevormorg/tech-rwkvkezgz",
     "tsaiton123/rwkv_benchmark",
     "turtle261/candle_rwkv7",
+    "twnchoi/rwkv7-sd855-hvx",
     "txchen-USTC/Zig-RiR",
     "typoverflow/Decision-RWKV",
     "uasi/rwkv-in-150-lines-ex",
@@ -972,6 +972,7 @@
     "w1c2j3/rwkv-gepa-rust",
     "w1c2j3/rwkv-pi",
     "w1c2j3/rwkv-pi-showcase",
+    "w1c2j3/rwkv7-agent-peft-notes",
     "w2404/rwkv-examples",
     "wangkeyu-u/rwkv-statetrace-agent",
     "waterhigh/RWKV-VLA",
