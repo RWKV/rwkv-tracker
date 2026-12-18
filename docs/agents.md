@@ -2,16 +2,21 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 61 · **Snapshot:** 2026-12-17T11:06:02.622690Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 66 · **Snapshot:** 2026-12-18T10:40:04.054623Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-17 | 5 | Strict Agent |
-| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-17 | 5 | Agent-related project |
+| [rsi-lab](https://github.com/OnixResearch/rsi-lab) | 2026-12-18 | 0 | Agent-related project |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-18 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-18 | 5 | Agent-related project |
+| [NextTransformer](https://github.com/Interactive-Active-AI/NextTransformer) | 2026-12-18 | 526 | Agent-related project |
+| [gpt_academic](https://github.com/jianrec/gpt_academic) | 2026-12-18 | 1 | Agent-related project |
+| [Zefa77](https://github.com/Zefa77/Zefa77) | 2026-12-18 | 0 | Agent-related project |
+| [memory-lab](https://github.com/OnixResearch/memory-lab) | 2026-12-18 | 0 | Agent-related project |
+| [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-18 | 1 | Agent-related project |
+| [AI-for-bilibili](https://github.com/downc301-hue/AI-for-bilibili) | 2026-12-18 | 0 | Agent-related project |
 | [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-17 | 3 | Strict Agent |
-| [AI-for-bilibili](https://github.com/downc301-hue/AI-for-bilibili) | 2026-12-16 | 0 | Agent-related project |
 | [RWKV-Full-Duplex](https://github.com/Nice0o0/RWKV-Full-Duplex) | 2026-12-16 | 1 | Agent-related project |
-| [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-15 | 1 | Agent-related project |
 | [neural-sym](https://github.com/GenildoNogueira/neural-sym) | 2026-12-15 | 0 | Agent-related project |
 | [gooserag-path-reranker](https://github.com/Shutong-Hou/gooserag-path-reranker) | 2026-12-14 | 0 | Agent-related project |
 | [rwkv-pi](https://github.com/w1c2j3/rwkv-pi) | 2026-12-14 | 0 | Agent-related project |
