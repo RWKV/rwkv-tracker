@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-18T10:40:04.054623Z",
+  "last_success_started_at": "2026-12-19T10:11:11.157782Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -783,6 +783,7 @@
     "mgustineli/scalable-RWKV",
     "michaelc-yu/RWKV-othello",
     "miifanboy/rwkv7-mtp",
+    "minshiquan/Holo-RWKV",
     "mitravarun123/transformer-rwkv-retnet-benchmark",
     "miyako/ai00",
     "moemoeria/rwkv-jax",
