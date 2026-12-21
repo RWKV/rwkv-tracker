@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-20T10:15:37.888799Z",
+  "last_success_started_at": "2026-12-21T12:03:15.440099Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -538,6 +538,7 @@
     "cauwen/rWkVbrupdu",
     "cerdasbuatan/rwkv",
     "cgisky1980/AI00_ChatRWKV_Pi",
+    "cgisky1980/CUA-RSI",
     "cgisky1980/awesome-RWKV",
     "cgisky1980/bo-pie",
     "cgisky1980/dspark-rwkv",

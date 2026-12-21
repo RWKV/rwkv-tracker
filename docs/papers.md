@@ -2,10 +2,11 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 154 · **Snapshot:** 2026-12-20T10:15:37.888799Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 155 · **Snapshot:** 2026-12-21T12:03:15.440099Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
+| [Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream](https://arxiv.org/abs/2612.29956) | 2026-12-18 | 2026-12-18 | Yide Lin, for the WhiteMoonsoil Omega-Lab Research Team |
 | [SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision](https://arxiv.org/abs/2612.28671) | 2026-12-17 | 2026-12-17 | Yusen Qiu, Long Chen, Jiangrong Shen et al. |
 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687) | 2026-12-16 | 2026-12-16 | Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang et al. |
 | [CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation](https://arxiv.org/abs/2612.22325) | 2026-12-14 | 2026-12-14 | Hanxu Zhang, Chen Jia, Hui Liu et al. |
