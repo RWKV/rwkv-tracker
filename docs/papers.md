@@ -2,10 +2,11 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 155 · **Snapshot:** 2026-12-21T12:03:15.440099Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 156 · **Snapshot:** 2026-12-23T11:40:09.498103Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
+| [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943) | 2026-12-20 | 2026-12-20 | Xinlong Xu, Yoshua Y. Li |
 | [Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream](https://arxiv.org/abs/2612.29956) | 2026-12-18 | 2026-12-18 | Yide Lin, for the WhiteMoonsoil Omega-Lab Research Team |
 | [SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision](https://arxiv.org/abs/2612.28671) | 2026-12-17 | 2026-12-17 | Yusen Qiu, Long Chen, Jiangrong Shen et al. |
 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687) | 2026-12-16 | 2026-12-16 | Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang et al. |
@@ -67,7 +68,7 @@ All papers matching the RWKV title/abstract query, ordered by first arXiv submis
 | [FRWKV:Frequency-Domain Linear Attention for Long-Term Time Series Forecasting](https://arxiv.org/abs/2512.07539) | 2025-12-08 | 2025-12-09 | Qingyuan Yang, Shizhuo Deng, Dongyue Chen et al. |
 | [Towards Edge General Intelligence: Knowledge Distillation for Mobile Agentic AI](https://arxiv.org/abs/2511.19947) | 2025-11-25 | 2025-11-25 | Yuxuan Wu, Linghan Ma, Ruichen Zhang et al. |
 | [RWKV-PCSSC: Exploring RWKV Model for Point Cloud Semantic Scene Completion](https://arxiv.org/abs/2511.09878) | 2025-11-13 | 2025-11-13 | Wenzhe He, Xiaojun Chen, Wentang Chen et al. |
-| [Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV](https://arxiv.org/abs/2511.06741) | 2025-11-10 | 2026-03-19 | Wenbo Huang, Jinghui Zhang, Zhenghao Chen et al. |
+| [Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV](https://arxiv.org/abs/2511.06741) | 2025-11-10 | 2026-12-22 | Wenbo Huang, Jinghui Zhang, Zhenghao Chen et al. |
 | [MRT: Learning Compact Representations with Mixed RWKV-Transformer for Extreme Image Compression](https://arxiv.org/abs/2511.06717) | 2025-11-10 | 2025-11-14 | Han Liu, Hengyu Man, Xingtao Wang et al. |
 | [Language Model Behavioral Phases are Consistent Across Architecture, Training Data, and Scale](https://arxiv.org/abs/2510.24963) | 2025-10-28 | 2025-10-28 | James A. Michaelov, Roger P. Levy, Benjamin K. Bergen |
 | [ITC-RWKV: Interactive Tissue-Cell Modeling with Recurrent Key-Value Aggregation for Histopathological Subtyping](https://arxiv.org/abs/2510.21479) | 2025-10-24 | 2025-10-24 | Yating Huang, Qijun Yang, Lintao Xiang et al. |
