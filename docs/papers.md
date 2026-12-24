@@ -2,11 +2,11 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 156 · **Snapshot:** 2026-12-23T11:40:09.498103Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 156 · **Snapshot:** 2026-12-24T11:45:29.394801Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
-| [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943) | 2026-12-20 | 2026-12-20 | Xinlong Xu, Yoshua Y. Li |
+| [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943) | 2026-12-20 | 2026-12-23 | Xinlong Xu, Yoshua Y. Li |
 | [Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream](https://arxiv.org/abs/2612.29956) | 2026-12-18 | 2026-12-18 | Yide Lin, for the WhiteMoonsoil Omega-Lab Research Team |
 | [SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision](https://arxiv.org/abs/2612.28671) | 2026-12-17 | 2026-12-17 | Yusen Qiu, Long Chen, Jiangrong Shen et al. |
 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687) | 2026-12-16 | 2026-12-16 | Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang et al. |
