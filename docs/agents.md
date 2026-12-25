@@ -2,31 +2,32 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 74 · **Snapshot:** 2026-12-24T11:45:29.394801Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 75 · **Snapshot:** 2026-12-25T11:40:04.816879Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
-| [rwkvtune](https://github.com/aierwiki/rwkvtune) | 2026-12-24 | 3 | Agent-related project |
-| [interpctl](https://github.com/kdubovikov/interpctl) | 2026-12-24 | 0 | Agent-related project |
+| [rsi-lab](https://github.com/OnixResearch/rsi-lab) | 2026-12-25 | 0 | Agent-related project |
+| [interpctl](https://github.com/kdubovikov/interpctl) | 2026-12-25 | 0 | Agent-related project |
+| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-25 | 5 | Strict Agent |
+| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-25 | 5 | Agent-related project |
+| [CUA-RSI](https://github.com/cgisky1980/CUA-RSI) | 2026-12-25 | 3 | Agent-related project |
+| [vssm-pager](https://github.com/MuhammadTayyabNasir/vssm-pager) | 2026-12-25 | 0 | Agent-related project |
+| [srrs](https://github.com/ryjm/srrs) | 2026-12-25 | 50 | Agent-related project |
+| [gooserag-path-reranker](https://github.com/Shutong-Hou/gooserag-path-reranker) | 2026-12-25 | 0 | Agent-related project |
+| [memory-lab](https://github.com/OnixResearch/memory-lab) | 2026-12-25 | 0 | Agent-related project |
+| [rwkvtune](https://github.com/aierwiki/rwkvtune) | 2026-12-25 | 3 | Agent-related project |
+| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-25 | 4 | Strict Agent |
+| [moirai](https://github.com/skypepolus/moirai) | 2026-12-25 | 0 | Agent-related project |
+| [Cardinal](https://github.com/SirCollins-Agency/Cardinal) | 2026-12-24 | 0 | Agent-related project |
+| [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-24 | 1 | Agent-related project |
+| [NextTransformer](https://github.com/Interactive-Active-AI/NextTransformer) | 2026-12-24 | 528 | Agent-related project |
+| [RWKV-Full-Duplex](https://github.com/Nice0o0/RWKV-Full-Duplex) | 2026-12-24 | 2 | Agent-related project |
+| [Cardinal1](https://github.com/SirCollins-Agency/Cardinal1) | 2026-12-24 | 0 | Agent-related project |
 | [RWKV-DeepResearch](https://github.com/RWKV-Vibe/RWKV-DeepResearch) | 2026-12-24 | 0 | Agent-related project |
-| [dsh-rwkv-plugin](https://github.com/No-22-Github/dsh-rwkv-plugin) | 2026-12-24 | 4 | Strict Agent |
-| [rsi-lab](https://github.com/OnixResearch/rsi-lab) | 2026-12-24 | 0 | Agent-related project |
-| [memory-lab](https://github.com/OnixResearch/memory-lab) | 2026-12-24 | 0 | Agent-related project |
-| [srrs](https://github.com/ryjm/srrs) | 2026-12-24 | 50 | Agent-related project |
 | [Zefa77](https://github.com/Zefa77/Zefa77) | 2026-12-23 | 0 | Agent-related project |
-| [starbody-core](https://github.com/cesarcastrodev/starbody-core) | 2026-12-23 | 1 | Agent-related project |
-| [moirai](https://github.com/skypepolus/moirai) | 2026-12-23 | 0 | Agent-related project |
 | [neural-sym](https://github.com/GenildoNogueira/neural-sym) | 2026-12-23 | 0 | Agent-related project |
-| [ai00-x-client](https://github.com/cgisky1980/ai00-x-client) | 2026-12-23 | 5 | Strict Agent |
-| [AI00-X](https://github.com/cgisky1980/AI00-X) | 2026-12-23 | 5 | Agent-related project |
 | [dsh-RWKV-Mount](https://github.com/Nice0o0/dsh-RWKV-Mount) | 2026-12-23 | 0 | Agent-related project |
-| [Cardinal](https://github.com/SirCollins-Agency/Cardinal) | 2026-12-23 | 0 | Agent-related project |
-| [RWKV-Full-Duplex](https://github.com/Nice0o0/RWKV-Full-Duplex) | 2026-12-23 | 2 | Agent-related project |
-| [NextTransformer](https://github.com/Interactive-Active-AI/NextTransformer) | 2026-12-23 | 528 | Agent-related project |
-| [vssm-pager](https://github.com/MuhammadTayyabNasir/vssm-pager) | 2026-12-23 | 0 | Agent-related project |
-| [CUA-RSI](https://github.com/cgisky1980/CUA-RSI) | 2026-12-22 | 3 | Agent-related project |
 | [AI-for-bilibili](https://github.com/downc301-hue/AI-for-bilibili) | 2026-12-22 | 0 | Agent-related project |
-| [gooserag-path-reranker](https://github.com/Shutong-Hou/gooserag-path-reranker) | 2026-12-21 | 0 | Agent-related project |
 | [rwkv-pi](https://github.com/w1c2j3/rwkv-pi) | 2026-12-21 | 0 | Agent-related project |
 | [agent-eta](https://github.com/notnotnotnoone/agent-eta) | 2026-12-19 | 0 | Agent-related project |
 | [NyArness](https://github.com/Bilkawitch/NyArness) | 2026-12-18 | 0 | Agent-related project |

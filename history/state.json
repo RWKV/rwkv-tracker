@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-24T11:45:29.394801Z",
+  "last_success_started_at": "2026-12-25T11:40:04.816879Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -400,7 +400,7 @@
     "Shixu0310/RWKV_TS_FV",
     "Shutong-Hou/CropRWKV",
     "SingingRivulet/InnerDNN",
-    "SirCollins-Agency/Cardinal",
+    "SirCollins-Agency/Cardinal1",
     "SmerkyG/RWKV_Explained",
     "SpectralPillager/RWKV-soko",
     "SpectralPillager/RWKV7-statetuning",
