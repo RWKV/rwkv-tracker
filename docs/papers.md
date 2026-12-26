@@ -2,7 +2,7 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 156 · **Snapshot:** 2026-12-25T11:40:04.816879Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 156 · **Snapshot:** 2026-12-26T11:08:32.719497Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|

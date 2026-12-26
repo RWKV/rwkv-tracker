@@ -2,14 +2,14 @@
 
 A daily summary of RWKV projects, model updates, agent projects, papers, and development activity.
 
-**Last fetched:** 2026-12-25T11:40:04.816879Z · **[Complete JSON data](data.json)**
+**Last fetched:** 2026-12-26T11:08:32.719497Z · **[Complete JSON data](data.json)**
 
 ## Overview
 
 | Type | Records | Complete Markdown list |
 |---|---:|---|
-| GitHub projects | 1,069 | [github.md](docs/github.md) |
-| Model updates | 1,032 | [models.md](docs/models.md) |
+| GitHub projects | 1,067 | [github.md](docs/github.md) |
+| Model updates | 1,035 | [models.md](docs/models.md) |
 | Agent projects | 75 | [agents.md](docs/agents.md) |
 | arXiv papers | 156 | [papers.md](docs/papers.md) |
 
@@ -25,31 +25,31 @@ The 25 most recent events across all sources. GitHub Pages shows the latest 100;
 
 | Date (UTC) | Type | Activity | Details |
 |---|---|---|---|
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-7.2B-G0-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-7.2B-G0-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-7.2B-G0-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-2.9B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-2.9B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-2.9B-World-v3-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-1.5B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-1.5B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-1.5B-World-v3-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-1.5B-G1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-1.5B-G1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-1.5B-G1-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-0.4B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-0.4B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-0.4B-World-v3-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-0.4B-G1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-0.4B-G1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-0.4B-G1-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v7-0.1B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-0.1B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-0.1B-World-v3-GGUF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v6-7B-World-v3-HF](https://huggingface.co/zhiyuan8/RWKV-v6-7B-World-v3-HF) | Changed downloads · model · zhiyuan8/RWKV-v6-7B-World-v3-HF |
-| 2026-12-25 11:40 | Change | [zhiyuan8/RWKV-v6-1.6B-World-v2.1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v6-1.6B-World-v2.1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v6-1.6B-World-v2.1-GGUF |
-| 2026-12-25 11:40 | Change | [yueyulin/RwkvInQwen2.5-7B-base](https://huggingface.co/yueyulin/RwkvInQwen2.5-7B-base) | Changed downloads · model · yueyulin/RwkvInQwen2.5-7B-base |
-| 2026-12-25 11:40 | Change | [ybgwon96/llamacpp-rwkv-nul-oob-poc](https://huggingface.co/ybgwon96/llamacpp-rwkv-nul-oob-poc) | Changed downloads · model · ybgwon96/llamacpp-rwkv-nul-oob-poc |
-| 2026-12-25 11:40 | Change | [yashmahe2018/vanilla-skip-rwkv7-strict-small-babylm2026](https://huggingface.co/yashmahe2018/vanilla-skip-rwkv7-strict-small-babylm2026) | Changed downloads · model · yashmahe2018/vanilla-skip-rwkv7-strict-small-babylm2026 |
-| 2026-12-25 11:40 | Change | [yashmahe2018/rwkv7-halfclm-strict-small](https://huggingface.co/yashmahe2018/rwkv7-halfclm-strict-small) | Changed downloads · model · yashmahe2018/rwkv7-halfclm-strict-small |
-| 2026-12-25 11:40 | Change | [xiaol/gemma-4-e4B-hybrid-rnn-mem-rwkv-fable5-gpt5.5-v1-GGUF](https://huggingface.co/xiaol/gemma-4-e4B-hybrid-rnn-mem-rwkv-fable5-gpt5.5-v1-GGUF) | Changed downloads · model · xiaol/gemma-4-e4B-hybrid-rnn-mem-rwkv-fable5-gpt5.5-v1-GGUF |
-| 2026-12-25 11:40 | Change | [xiaol/RWKV-v4-raven-14B-one-state](https://huggingface.co/xiaol/RWKV-v4-raven-14B-one-state) | Changed downloads · model · xiaol/RWKV-v4-raven-14B-one-state |
-| 2026-12-25 11:40 | Change | [xiaol/Huggingface-RWKV-claude-for-mobile-v4-world-1.5B-16k](https://huggingface.co/xiaol/Huggingface-RWKV-claude-for-mobile-v4-world-1.5B-16k) | Changed downloads · model · xiaol/Huggingface-RWKV-claude-for-mobile-v4-world-1.5B-16k |
-| 2026-12-25 11:40 | Change | [xiaol/HF-RWKV-world-v4-claude-65k](https://huggingface.co/xiaol/HF-RWKV-world-v4-claude-65k) | Changed downloads · model · xiaol/HF-RWKV-world-v4-claude-65k |
-| 2026-12-25 11:40 | Change | [win10/Gemma4-HRM-RWKV-7-Untrained](https://huggingface.co/win10/Gemma4-HRM-RWKV-7-Untrained) | Changed downloads · model · win10/Gemma4-HRM-RWKV-7-Untrained |
-| 2026-12-25 11:40 | Change | [win10/Gemma4-HRM-RWKV-7-5B-Token](https://huggingface.co/win10/Gemma4-HRM-RWKV-7-5B-Token) | Changed downloads · model · win10/Gemma4-HRM-RWKV-7-5B-Token |
-| 2026-12-25 11:40 | Change | [vssm-pager](https://github.com/MuhammadTayyabNasir/vssm-pager) | Changed updated_at · agent · github.com/muhammadtayyabnasir/vssm-pager |
-| 2026-12-25 11:40 | Change | [umuthopeyildirim/fin-rwkv-430m](https://huggingface.co/umuthopeyildirim/fin-rwkv-430m) | Changed downloads · model · umuthopeyildirim/fin-rwkv-430m |
-| 2026-12-25 11:40 | Change | [umuthopeyildirim/fin-rwkv-1b5](https://huggingface.co/umuthopeyildirim/fin-rwkv-1b5) | Changed downloads · model · umuthopeyildirim/fin-rwkv-1b5 |
-| 2026-12-25 11:40 | Change | [umuthopeyildirim/fin-rwkv-169M](https://huggingface.co/umuthopeyildirim/fin-rwkv-169M) | Changed downloads · model · umuthopeyildirim/fin-rwkv-169M |
-| 2026-12-25 11:40 | Change | [tensorblock/SmerkyG_rwkv-6-world-3b-GGUF](https://huggingface.co/tensorblock/SmerkyG_rwkv-6-world-3b-GGUF) | Changed downloads · model · tensorblock/SmerkyG_rwkv-6-world-3b-GGUF |
-| 2026-12-25 11:40 | Change | [tensorblock/RWKV_v6-Finch-14B-HF-GGUF](https://huggingface.co/tensorblock/RWKV_v6-Finch-14B-HF-GGUF) | Changed downloads · model · tensorblock/RWKV_v6-Finch-14B-HF-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-7.2B-G0-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-7.2B-G0-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-7.2B-G0-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-2.9B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-2.9B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-2.9B-World-v3-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-2.9B-G1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-2.9B-G1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-2.9B-G1-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-1.5B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-1.5B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-1.5B-World-v3-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-1.5B-G1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-1.5B-G1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-1.5B-G1-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-0.4B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-0.4B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-0.4B-World-v3-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-0.4B-G1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-0.4B-G1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-0.4B-G1-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v7-0.1B-G1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v7-0.1B-G1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v7-0.1B-G1-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v6-7B-World-v3-HF](https://huggingface.co/zhiyuan8/RWKV-v6-7B-World-v3-HF) | Changed downloads · model · zhiyuan8/RWKV-v6-7B-World-v3-HF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v6-7B-World-v3-GGUF](https://huggingface.co/zhiyuan8/RWKV-v6-7B-World-v3-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v6-7B-World-v3-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v6-3B-World-v2.1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v6-3B-World-v2.1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v6-3B-World-v2.1-GGUF |
+| 2026-12-26 11:08 | Change | [zhiyuan8/RWKV-v6-1.6B-World-v2.1-GGUF](https://huggingface.co/zhiyuan8/RWKV-v6-1.6B-World-v2.1-GGUF) | Changed downloads · model · zhiyuan8/RWKV-v6-1.6B-World-v2.1-GGUF |
+| 2026-12-26 11:08 | Change | [zaguk/RWKV4Anki](https://github.com/zaguk/RWKV4Anki) | Changed stars, updated_at · repository · zaguk/RWKV4Anki |
+| 2026-12-26 11:08 | Change | [ybgwon96/llamacpp-rwkv-nul-oob-poc](https://huggingface.co/ybgwon96/llamacpp-rwkv-nul-oob-poc) | Changed downloads · model · ybgwon96/llamacpp-rwkv-nul-oob-poc |
+| 2026-12-26 11:08 | Change | [xiaol/rwkv-novel-agent-g1h-13b-ctx10240](https://huggingface.co/xiaol/rwkv-novel-agent-g1h-13b-ctx10240) | Changed downloads · model · xiaol/rwkv-novel-agent-g1h-13b-ctx10240 |
+| 2026-12-26 11:08 | Change | [xiaol/gemma-4-e4B-hybrid-rnn-mem-rwkv-fable5-gpt5.5-v1-GGUF](https://huggingface.co/xiaol/gemma-4-e4B-hybrid-rnn-mem-rwkv-fable5-gpt5.5-v1-GGUF) | Changed downloads · model · xiaol/gemma-4-e4B-hybrid-rnn-mem-rwkv-fable5-gpt5.5-v1-GGUF |
+| 2026-12-26 11:08 | Change | [xiaol/RWKV-v4-raven-14B-one-state](https://huggingface.co/xiaol/RWKV-v4-raven-14B-one-state) | Changed downloads · model · xiaol/RWKV-v4-raven-14B-one-state |
+| 2026-12-26 11:08 | Change | [xiaol/Huggingface-RWKV-claude-for-mobile-v4-world-1.5B-16k](https://huggingface.co/xiaol/Huggingface-RWKV-claude-for-mobile-v4-world-1.5B-16k) | Changed downloads · model · xiaol/Huggingface-RWKV-claude-for-mobile-v4-world-1.5B-16k |
+| 2026-12-26 11:08 | Change | [xiaol/HF-RWKV-world-v4-claude-65k](https://huggingface.co/xiaol/HF-RWKV-world-v4-claude-65k) | Changed downloads · model · xiaol/HF-RWKV-world-v4-claude-65k |
+| 2026-12-26 11:08 | Change | [win10/Gemma4-HRM-RWKV-7-Untrained](https://huggingface.co/win10/Gemma4-HRM-RWKV-7-Untrained) | Changed downloads · model · win10/Gemma4-HRM-RWKV-7-Untrained |
+| 2026-12-26 11:08 | Change | [wangyue114514/rwkv7-g1g-7.2b-hf](https://huggingface.co/wangyue114514/rwkv7-g1g-7.2b-hf) | Changed downloads · model · wangyue114514/rwkv7-g1g-7.2b-hf |
+| 2026-12-26 11:08 | Change | [wangyue114514/rwkv7-g1g-2.9b-hf](https://huggingface.co/wangyue114514/rwkv7-g1g-2.9b-hf) | Changed downloads · model · wangyue114514/rwkv7-g1g-2.9b-hf |
+| 2026-12-26 11:08 | Change | [wangyue114514/rwkv7-g1g-13.3b-hf](https://huggingface.co/wangyue114514/rwkv7-g1g-13.3b-hf) | Changed downloads · model · wangyue114514/rwkv7-g1g-13.3b-hf |
+| 2026-12-26 11:08 | Change | [wangyue114514/rwkv7-g1g-1.5b-hf](https://huggingface.co/wangyue114514/rwkv7-g1g-1.5b-hf) | Changed downloads · model · wangyue114514/rwkv7-g1g-1.5b-hf |
+| 2026-12-26 11:08 | Change | [wangyue114514/rwkv7-g1d-0.4b-hf](https://huggingface.co/wangyue114514/rwkv7-g1d-0.4b-hf) | Changed downloads · model · wangyue114514/rwkv7-g1d-0.4b-hf |
 
 ## Main model
 
