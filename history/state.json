@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-27T11:17:27.829416Z",
+  "last_success_started_at": "2026-12-28T13:28:27.428618Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -545,6 +545,7 @@
     "cerdasbuatan/rwkv",
     "cgisky1980/AI00_ChatRWKV_Pi",
     "cgisky1980/CUA-RSI",
+    "cgisky1980/ai-town-rwkv",
     "cgisky1980/ai00-x-engine",
     "cgisky1980/awesome-RWKV",
     "cgisky1980/bo-pie",
@@ -555,7 +556,6 @@
     "cgisky1980/rwkv-rsv",
     "cgisky1980/rwkv-tts-rs",
     "cgisky1980/rwkv7-state-embedding",
-    "chenqi2013/RWKVBuddy",
     "chenqi2013/kotlinloadrwkv",
     "chenqi2013/rwkv_go",
     "chenqi2013/rwkvcommonutil",
@@ -979,6 +979,7 @@
     "w1c2j3/RWKV-Duplex",
     "w1c2j3/RWKV-SearchReader",
     "w1c2j3/cinema-pipeline",
+    "w1c2j3/rwkv-anchor-opd-notes",
     "w1c2j3/rwkv-pi",
     "w1c2j3/rwkv-pi-showcase",
     "w1c2j3/rwkv7-agent-peft-notes",
