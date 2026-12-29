@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-28T13:28:27.428618Z",
+  "last_success_started_at": "2026-12-29T12:51:07.405999Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -982,6 +982,7 @@
     "w1c2j3/rwkv-anchor-opd-notes",
     "w1c2j3/rwkv-pi",
     "w1c2j3/rwkv-pi-showcase",
+    "w1c2j3/rwkv-translator",
     "w1c2j3/rwkv7-agent-peft-notes",
     "w2404/rwkv-examples",
     "wangkeyu-u/rwkv-statetrace-agent",

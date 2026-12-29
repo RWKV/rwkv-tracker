@@ -2,10 +2,12 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 156 · **Snapshot:** 2026-12-28T13:28:27.428618Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 158 · **Snapshot:** 2026-12-29T12:51:07.405999Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
+| [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320) | 2026-12-28 | 2026-12-28 | Hayatullah Hassanpour, Josue Obregon |
+| [Do RWKV Models Pivot Through English? A Calibrated and Causal Study](https://arxiv.org/abs/2612.43057) | 2026-12-26 | 2026-12-26 | Vrishab Anurag Venkataraghavan, Ali Sakour, Yong Kang Lim |
 | [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943) | 2026-12-20 | 2026-12-23 | Xinlong Xu, Yoshua Y. Li |
 | [Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream](https://arxiv.org/abs/2612.29956) | 2026-12-18 | 2026-12-18 | Yide Lin, for the WhiteMoonsoil Omega-Lab Research Team |
 | [SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision](https://arxiv.org/abs/2612.28671) | 2026-12-17 | 2026-12-17 | Yusen Qiu, Long Chen, Jiangrong Shen et al. |
