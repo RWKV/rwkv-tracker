@@ -2,7 +2,7 @@
 
 All papers matching the RWKV title/abstract query, ordered by first arXiv submission.
 
-**Records:** 158 · **Snapshot:** 2026-12-29T12:51:07.405999Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
+**Records:** 158 · **Snapshot:** 2026-12-31T12:31:28.632519Z · **[Source](https://arxiv.org/search/?query=RWKV&searchtype=all)**
 
 | Project | Published | Updated | Authors |
 |---|---|---|---|
@@ -35,7 +35,7 @@ All papers matching the RWKV title/abstract query, ordered by first arXiv submis
 | [DeltaLog: Deferred Materialization of Recurrent States for Linear Attention Decoding](https://arxiv.org/abs/2608.15533) | 2026-08-16 | 2026-08-16 | Junqing Lin, Jingwei Sun, Guangzhong Sun |
 | [Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks](https://arxiv.org/abs/2608.05144) | 2026-08-05 | 2026-08-07 | Boxiu Li, Zimo Wen, Yijia Fan et al. |
 | [Compass: Degradation-Simulated Reciprocal Learning with Lightweight Needle RWKV for Multimodal Crack Segmentation under Missing Modalities](https://arxiv.org/abs/2608.03559) | 2026-08-04 | 2026-08-04 | Hui Liu, Chen Jia, Fan Shi et al. |
-| [CLUIE: Clustering-Aware Recurrent Propagation with Local Structural Compensation for Underwater Image Enhancement](https://arxiv.org/abs/2607.21467) | 2026-07-23 | 2026-07-23 | Kui Jiang, Zefan Feng, Laibin Chang et al. |
+| [CLUIE: Clustering-Guided Recurrent Trajectories for Underwater Image Enhancement](https://arxiv.org/abs/2607.21467) | 2026-07-23 | 2026-12-29 | Kui Jiang, Zefan Feng, Laibin Chang et al. |
 | [One More Time: Revisiting Neural Quantum States from a Reinforcement Learning Perspective](https://arxiv.org/abs/2607.02292) | 2026-07-02 | 2026-07-02 | Juan Agustín Duque, Sergio García Heredia, Vinicius Hernandes et al. |
 | [MG-RWKV: Multi-Grained Context-Aware RWKV for Temporal Forgery Localization](https://arxiv.org/abs/2607.00902) | 2026-07-01 | 2026-07-01 | Jingchen Ni, Cangjin Yu, Dan Jiang et al. |
 | [ASSCG: Just-Right Gating over Chattering for Fast-Slow LLM Planning in Autonomous Driving](https://arxiv.org/abs/2606.25509) | 2026-06-24 | 2026-06-24 | Sining Ang, Yuan Chen, Liu Haiyan et al. |

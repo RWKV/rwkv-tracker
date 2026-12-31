@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-29T12:51:07.405999Z",
+  "last_success_started_at": "2026-12-31T12:31:28.632519Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -52,6 +52,7 @@
     "Ai00-X/ai00_server",
     "Ai00-X/rwkv-agent-kit",
     "Ai00-X/rwkv-prompt-format",
+    "AkihaZhang/anki-rwkv-zh-cn",
     "AlexSabaka/RWKV-MLX",
     "Alic-Li/BlackGoose_Rimer",
     "Alic-Li/DFT_25_RWKV-V7",
@@ -80,6 +81,7 @@
     "AryanJ-afk/RWKV",
     "Aster-amellus/rwkv_rs",
     "Atome-FE/llama-node",
+    "Aurnix/fireball",
     "B1rdB1rd/RWKV-Instruct",
     "BBuf/RWKV-World-HF-Tokenizer",
     "BBuf/flash-rwkv",
@@ -422,6 +424,7 @@
     "SynthiaDL/web-rwkv-online",
     "THU-ZHB/RWKV",
     "TNOTawa/MuRWKV",
+    "TT0518/terspike",
     "ThinkThroughLabs/AltaeraAI",
     "Thorballer/rosa-exact-retrieval",
     "ThuJie/RWKV-v7",
