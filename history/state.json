@@ -1,6 +1,6 @@
 {
   "history_start": "2026-11-04T01:40:02.878390Z",
-  "last_success_started_at": "2026-12-31T12:31:28.632519Z",
+  "last_success_started_at": "2027-01-01T12:58:45.873301Z",
   "scanned_repositories": [
     "00ffcc/chunkRWKV6",
     "00ffcc/conRWKV",
@@ -481,7 +481,6 @@
     "Zhou1237/PRCERWKV",
     "ZhuangtianXu/Decision-RWKV",
     "ZinCoin/Tree_Of_Thought_RWKV",
-    "a-rk-on/arkon",
     "aabbdev/rosa",
     "aabbdev/rwkv-publisher",
     "aabbdev/state-model-interface",
@@ -640,6 +639,7 @@
     "friendmine/rwkv_mlx",
     "fzy-eng/MD-RWKV-UNet",
     "gabrielapetersonphdforgd5676/RWKV-LM",
+    "gnaneswar675/early-sepsis-detection-ehr-rwkv7",
     "googlefan256/clean_rwkv7",
     "guanyilun/rwkv.jl",
     "guinmoon/LLMFarm",
@@ -1062,6 +1062,7 @@
     "yyqtc/rwkv_learning",
     "zaguk/RWKV4Anki",
     "zaguk/rwkv-srs",
+    "zball-bz/librime-rwkv7",
     "zcomputerwiz/rwkv-rosa-compute",
     "zdxdsw/inductive_counting_with_LMs",
     "zebulontaylor/RWKV-LM-RLHF",
