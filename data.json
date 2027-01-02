@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:58:45.873301Z",
+  "generated_at": "2027-01-02T11:38:02.632224Z",
   "sources": {
     "repository": "https://github.com/search?o=desc&p=1&q=rwkv&s=updated&type=Repositories",
     "agent": "https://agent.objects.rwkvos.com/en",
@@ -17,16 +17,341 @@
   },
   "projects": [
     {
+      "kind": "repository",
+      "id": "DorianWynorve/rwkv.cpp",
+      "name": "DorianWynorve/rwkv.cpp",
+      "url": "https://github.com/DorianWynorve/rwkv.cpp",
+      "description": "",
+      "updated_at": "2027-01-02T11:30:04Z",
+      "pushed_at": "2027-01-02T11:30:04Z",
+      "created_at": "2027-01-02T11:30:02Z",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "archived": false
+    },
+    {
+      "kind": "repository",
+      "id": "BlinkDL/ChatRWKV",
+      "name": "BlinkDL/ChatRWKV",
+      "url": "https://github.com/BlinkDL/ChatRWKV",
+      "description": "ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source.",
+      "updated_at": "2027-01-02T11:22:07Z",
+      "pushed_at": "2026-07-19T19:09:29Z",
+      "created_at": "2023-01-13T08:07:40Z",
+      "stars": 9470,
+      "forks": 681,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "erenyeager-1/RWKV-Qwen3-1.7B-2Bit-net",
+      "name": "erenyeager-1/RWKV-Qwen3-1.7B-2Bit-net",
+      "url": "https://huggingface.co/erenyeager-1/RWKV-Qwen3-1.7B-2Bit-net",
+      "description": "",
+      "updated_at": "2027-01-02T10:07:05Z",
+      "created_at": "2027-01-02T10:07:05Z",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "repository",
+      "id": "BlinkDL/AI-Writer",
+      "name": "BlinkDL/AI-Writer",
+      "url": "https://github.com/BlinkDL/AI-Writer",
+      "description": "AI 写小说，生成玄幻和言情网文等等。中文预训练生成模型。采用我的 RWKV 模型，类似 GPT-2 。AI写作。RWKV for Chinese novel generation.",
+      "updated_at": "2027-01-02T10:06:26Z",
+      "pushed_at": "2025-05-15T10:31:45Z",
+      "created_at": "2021-07-26T22:43:14Z",
+      "stars": 3966,
+      "forks": 565,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "repository",
+      "id": "binary-husky/gpt_academic",
+      "name": "binary-husky/gpt_academic",
+      "url": "https://github.com/binary-husky/gpt_academic",
+      "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
+      "updated_at": "2027-01-02T09:37:03Z",
+      "pushed_at": "2026-01-25T12:33:10Z",
+      "created_at": "2023-03-20T09:05:13Z",
+      "stars": 71819,
+      "forks": 8243,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "repository",
+      "id": "BlinkDL/RWKV-LM",
+      "name": "BlinkDL/RWKV-LM",
+      "url": "https://github.com/BlinkDL/RWKV-LM",
+      "description": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.",
+      "updated_at": "2027-01-02T09:25:18Z",
+      "pushed_at": "2026-12-25T12:20:49Z",
+      "created_at": "2021-08-08T06:05:27Z",
+      "stars": 14823,
+      "forks": 1026,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "rwkv-rs/rwkv7-g1-st",
+      "name": "rwkv-rs/rwkv7-g1-st",
+      "url": "https://huggingface.co/rwkv-rs/rwkv7-g1-st",
+      "description": "",
+      "updated_at": "2027-01-02T09:09:38Z",
+      "created_at": "2026-08-07T13:23:06Z",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "model",
+      "id": "OpenMOSE/RWKV-Qwen3-1.7B-2Bit-net",
+      "name": "OpenMOSE/RWKV-Qwen3-1.7B-2Bit-net",
+      "url": "https://huggingface.co/OpenMOSE/RWKV-Qwen3-1.7B-2Bit-net",
+      "description": "",
+      "updated_at": "2027-01-02T08:23:43Z",
+      "created_at": "2027-01-02T08:18:30Z",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "repository",
+      "id": "KYU49/torahime-engine",
+      "name": "KYU49/torahime-engine",
+      "url": "https://github.com/KYU49/torahime-engine",
+      "description": "寅姫エンジン (Torahime Engine) - RWKV-7 99.6M 軽量・高精度 日本語かな漢字変換モデル (GGUF)",
+      "updated_at": "2027-01-02T06:45:47Z",
+      "pushed_at": "2027-01-02T06:14:06Z",
+      "created_at": "2027-01-02T05:59:21Z",
+      "stars": 1,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "archived": false
+    },
+    {
+      "kind": "repository",
+      "id": "w1c2j3/rwkv-translator",
+      "name": "w1c2j3/rwkv-translator",
+      "url": "https://github.com/w1c2j3/rwkv-translator",
+      "description": "High-concurrency RWKV-7 1.5B (W8A16, 2.38 GiB VRAM) EN<->ZH & JA->ZH browser translator (Chrome/Edge MV3 + Zotero/DeepL/OpenAI gateway)",
+      "updated_at": "2027-01-02T05:46:32Z",
+      "pushed_at": "2026-12-29T12:27:45Z",
+      "created_at": "2026-12-28T05:00:24Z",
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "litert-community/Vision-RWKV-S-LiteRT",
+      "name": "litert-community/Vision-RWKV-S-LiteRT",
+      "url": "https://huggingface.co/litert-community/Vision-RWKV-S-LiteRT",
+      "description": "",
+      "updated_at": "2027-01-02T04:40:17Z",
+      "created_at": "2026-07-08T07:14:31Z",
+      "downloads": 103,
+      "likes": 2,
+      "pipeline_tag": "image-classification",
+      "main": false
+    },
+    {
+      "kind": "model",
+      "id": "litert-community/RWKV-7-World-0.1B-LiteRT",
+      "name": "litert-community/RWKV-7-World-0.1B-LiteRT",
+      "url": "https://huggingface.co/litert-community/RWKV-7-World-0.1B-LiteRT",
+      "description": "",
+      "updated_at": "2027-01-02T04:38:42Z",
+      "created_at": "2026-07-07T13:51:16Z",
+      "downloads": 141,
+      "likes": 1,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "repository",
+      "id": "josStorer/RWKV-Runner",
+      "name": "josStorer/RWKV-Runner",
+      "url": "https://github.com/josStorer/RWKV-Runner",
+      "description": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open source and available for commercial use.",
+      "updated_at": "2027-01-02T02:57:20Z",
+      "pushed_at": "2026-11-02T15:42:56Z",
+      "created_at": "2023-05-05T04:21:56Z",
+      "stars": 6510,
+      "forks": 594,
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "kind": "repository",
+      "id": "zaguk/RWKV4Anki",
+      "name": "zaguk/RWKV4Anki",
+      "url": "https://github.com/zaguk/RWKV4Anki",
+      "description": "",
+      "updated_at": "2027-01-02T01:58:00Z",
+      "pushed_at": "2026-12-24T06:22:57Z",
+      "created_at": "2026-07-18T05:26:56Z",
+      "stars": 143,
+      "forks": 7,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "repository",
+      "id": "LuRenJiasWorld/RWKZ",
+      "name": "LuRenJiasWorld/RWKZ",
+      "url": "https://github.com/LuRenJiasWorld/RWKZ",
+      "description": "An open-source Rust implementation of Fabrice Bellard's ts_zip — lossless text compression powered by a tiny RWKV language model that understands what it reads. Apache 2.0 licensed.",
+      "updated_at": "2027-01-02T01:09:51Z",
+      "pushed_at": "2026-05-01T18:29:07Z",
+      "created_at": "2026-05-01T16:17:01Z",
+      "stars": 3,
+      "forks": 0,
+      "language": "Rust",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "shoumenchougou/RWKV7-G1o-13.3B-GGUF",
+      "name": "shoumenchougou/RWKV7-G1o-13.3B-GGUF",
+      "url": "https://huggingface.co/shoumenchougou/RWKV7-G1o-13.3B-GGUF",
+      "description": "",
+      "updated_at": "2027-01-01T21:30:20Z",
+      "created_at": "2027-01-01T19:29:22Z",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "model",
+      "id": "shoumenchougou/RWKV7-G1o-13.3B-20261231-FLA",
+      "name": "shoumenchougou/RWKV7-G1o-13.3B-20261231-FLA",
+      "url": "https://huggingface.co/shoumenchougou/RWKV7-G1o-13.3B-20261231-FLA",
+      "description": "",
+      "updated_at": "2027-01-01T19:19:28Z",
+      "created_at": "2027-01-01T18:31:01Z",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "model",
+      "id": "RWKV/RWKV7-G1o-13.3B-20261231",
+      "name": "RWKV/RWKV7-G1o-13.3B-20261231",
+      "url": "https://huggingface.co/RWKV/RWKV7-G1o-13.3B-20261231",
+      "description": "",
+      "updated_at": "2027-01-01T18:25:52Z",
+      "created_at": "2027-01-01T17:40:48Z",
+      "downloads": 0,
+      "likes": 2,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "repository",
+      "id": "RafaelUI/rwkv-state-write_ARTICLE",
+      "name": "RafaelUI/rwkv-state-write_ARTICLE",
+      "url": "https://github.com/RafaelUI/rwkv-state-write_ARTICLE",
+      "description": "",
+      "updated_at": "2027-01-01T16:27:05Z",
+      "pushed_at": "2027-01-01T16:25:34Z",
+      "created_at": "2027-01-01T16:24:57Z",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "shoumenchougou/RWKV7-G1o-7.2B-GGUF",
+      "name": "shoumenchougou/RWKV7-G1o-7.2B-GGUF",
+      "url": "https://huggingface.co/shoumenchougou/RWKV7-G1o-7.2B-GGUF",
+      "description": "",
+      "updated_at": "2027-01-01T15:54:09Z",
+      "created_at": "2027-01-01T14:48:35Z",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "repository",
+      "id": "bsk498/Kioku-RWKV-bsk",
+      "name": "bsk498/Kioku-RWKV-bsk",
+      "url": "https://github.com/bsk498/Kioku-RWKV-bsk",
+      "description": "",
+      "updated_at": "2027-01-01T15:34:41Z",
+      "pushed_at": "2027-01-02T00:53:19Z",
+      "created_at": "2026-12-30T22:28:36Z",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "shoumenchougou/RWKV7-G1o-7.2B-20261231-FLA",
+      "name": "shoumenchougou/RWKV7-G1o-7.2B-20261231-FLA",
+      "url": "https://huggingface.co/shoumenchougou/RWKV7-G1o-7.2B-20261231-FLA",
+      "description": "",
+      "updated_at": "2027-01-01T14:32:39Z",
+      "created_at": "2027-01-01T13:56:53Z",
+      "downloads": 0,
+      "likes": 0,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
+      "kind": "repository",
+      "id": "Nice0o0/stateswap",
+      "name": "Nice0o0/stateswap",
+      "url": "https://github.com/Nice0o0/stateswap",
+      "description": "🐱 One RWKV-7 base, N personas: train each persona into a few-MB initial state (S0) and hot-swap it at serving time.API, WebUI, plus reproducible S0 research: phase transitions, persona anatomy, inheritance.",
+      "updated_at": "2027-01-01T14:16:41Z",
+      "pushed_at": "2026-12-12T11:02:19Z",
+      "created_at": "2026-08-30T15:28:20Z",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "kind": "model",
+      "id": "RWKV/RWKV7-G1o-7.2B-20261231",
+      "name": "RWKV/RWKV7-G1o-7.2B-20261231",
+      "url": "https://huggingface.co/RWKV/RWKV7-G1o-7.2B-20261231",
+      "description": "",
+      "updated_at": "2027-01-01T13:50:48Z",
+      "created_at": "2027-01-01T13:23:24Z",
+      "downloads": 0,
+      "likes": 1,
+      "pipeline_tag": "text-generation",
+      "main": false
+    },
+    {
       "kind": "model",
       "id": "shoumenchougou/RWKV7-G1o-2.9B-GGUF",
       "name": "shoumenchougou/RWKV7-G1o-2.9B-GGUF",
       "url": "https://huggingface.co/shoumenchougou/RWKV7-G1o-2.9B-GGUF",
       "description": "",
-      "updated_at": "2027-01-01T12:45:32Z",
+      "updated_at": "2027-01-01T13:13:41Z",
       "created_at": "2027-01-01T12:45:32Z",
       "downloads": 0,
       "likes": 0,
-      "pipeline_tag": null,
+      "pipeline_tag": "text-generation",
       "main": false
     },
     {
@@ -51,7 +376,7 @@
       "updated_at": "2027-01-01T12:37:13Z",
       "created_at": "2027-01-01T12:12:52Z",
       "downloads": 0,
-      "likes": 0,
+      "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
     },
@@ -64,7 +389,7 @@
       "updated_at": "2027-01-01T12:26:28Z",
       "created_at": "2027-01-01T12:09:37Z",
       "downloads": 0,
-      "likes": 1,
+      "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
     },
@@ -96,43 +421,15 @@
     },
     {
       "kind": "repository",
-      "id": "BlinkDL/RWKV-LM",
-      "name": "BlinkDL/RWKV-LM",
-      "url": "https://github.com/BlinkDL/RWKV-LM",
-      "description": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.",
-      "updated_at": "2027-01-01T11:38:47Z",
-      "pushed_at": "2026-12-25T12:20:49Z",
-      "created_at": "2021-08-08T06:05:27Z",
-      "stars": 14821,
-      "forks": 1025,
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
       "id": "JSchoreels/anki-rwkv",
       "name": "JSchoreels/anki-rwkv",
       "url": "https://github.com/JSchoreels/anki-rwkv",
       "description": "RWKV training and compression research for Anki, with a reproducible SRS benchmark baseline",
       "updated_at": "2027-01-01T11:37:22Z",
-      "pushed_at": "2027-01-01T12:35:12Z",
+      "pushed_at": "2027-01-02T11:37:27Z",
       "created_at": "2026-10-10T21:48:33Z",
       "stars": 53,
       "forks": 6,
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
-      "id": "binary-husky/gpt_academic",
-      "name": "binary-husky/gpt_academic",
-      "url": "https://github.com/binary-husky/gpt_academic",
-      "description": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
-      "updated_at": "2027-01-01T11:16:19Z",
-      "pushed_at": "2026-01-25T12:33:10Z",
-      "created_at": "2023-03-20T09:05:13Z",
-      "stars": 71814,
-      "forks": 8244,
       "language": "Python",
       "archived": false
     },
@@ -144,7 +441,7 @@
       "description": "",
       "updated_at": "2027-01-01T08:09:02Z",
       "created_at": "2025-03-07T17:05:50Z",
-      "downloads": 45306,
+      "downloads": 46327,
       "likes": 268,
       "pipeline_tag": "text-generation",
       "main": true
@@ -277,20 +574,6 @@
     },
     {
       "kind": "repository",
-      "id": "BlinkDL/ChatRWKV",
-      "name": "BlinkDL/ChatRWKV",
-      "url": "https://github.com/BlinkDL/ChatRWKV",
-      "description": "ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source.",
-      "updated_at": "2026-12-31T17:11:01Z",
-      "pushed_at": "2026-07-19T19:09:29Z",
-      "created_at": "2023-01-13T08:07:40Z",
-      "stars": 9471,
-      "forks": 681,
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
       "id": "wenda-LLM/wenda",
       "name": "wenda-LLM/wenda",
       "url": "https://github.com/wenda-LLM/wenda",
@@ -310,25 +593,11 @@
       "url": "https://github.com/cgisky1980/ai00-x-engine",
       "description": "Ai00-X Engine: high-performance pure-Rust GGUF inference engine — RWKV-7, MoE, ASR/TTS, OpenAI-compatible server and Web Console",
       "updated_at": "2026-12-31T14:50:00Z",
-      "pushed_at": "2027-01-01T09:21:59Z",
+      "pushed_at": "2027-01-02T07:42:41Z",
       "created_at": "2026-12-23T11:54:26Z",
       "stars": 4,
       "forks": 0,
       "language": "Rust",
-      "archived": false
-    },
-    {
-      "kind": "repository",
-      "id": "BlinkDL/AI-Writer",
-      "name": "BlinkDL/AI-Writer",
-      "url": "https://github.com/BlinkDL/AI-Writer",
-      "description": "AI 写小说，生成玄幻和言情网文等等。中文预训练生成模型。采用我的 RWKV 模型，类似 GPT-2 。AI写作。RWKV for Chinese novel generation.",
-      "updated_at": "2026-12-31T13:42:18Z",
-      "pushed_at": "2025-05-15T10:31:45Z",
-      "created_at": "2021-07-26T22:43:14Z",
-      "stars": 3965,
-      "forks": 565,
-      "language": "Python",
       "archived": false
     },
     {
@@ -475,7 +744,7 @@
       "description": "",
       "updated_at": "2026-12-31T07:14:14Z",
       "created_at": "2026-12-31T02:39:01Z",
-      "downloads": 0,
+      "downloads": 149,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -508,20 +777,6 @@
       "stars": 5,
       "forks": 1,
       "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
-      "id": "josStorer/RWKV-Runner",
-      "name": "josStorer/RWKV-Runner",
-      "url": "https://github.com/josStorer/RWKV-Runner",
-      "description": "A RWKV management and startup tool, full automation, only 8MB. And provides an interface compatible with the OpenAI API. RWKV is a large language model that is fully open source and available for commercial use.",
-      "updated_at": "2026-12-31T05:04:46Z",
-      "pushed_at": "2026-11-02T15:42:56Z",
-      "created_at": "2023-05-05T04:21:56Z",
-      "stars": 6509,
-      "forks": 594,
-      "language": "TypeScript",
       "archived": false
     },
     {
@@ -580,7 +835,7 @@
       "description": "",
       "updated_at": "2026-12-31T02:42:56Z",
       "created_at": "2026-12-29T10:36:04Z",
-      "downloads": 1495,
+      "downloads": 3284,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -753,20 +1008,6 @@
     },
     {
       "kind": "repository",
-      "id": "w1c2j3/rwkv-translator",
-      "name": "w1c2j3/rwkv-translator",
-      "url": "https://github.com/w1c2j3/rwkv-translator",
-      "description": "High-concurrency RWKV-7 1.5B (W8A16, 2.38 GiB VRAM) EN<->ZH & JA->ZH browser translator (Chrome/Edge MV3 + Zotero/DeepL/OpenAI gateway)",
-      "updated_at": "2026-12-30T06:34:06Z",
-      "pushed_at": "2026-12-29T12:27:45Z",
-      "created_at": "2026-12-28T05:00:24Z",
-      "stars": 1,
-      "forks": 0,
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
       "id": "datawhalechina/llms-from-scratch-cn",
       "name": "datawhalechina/llms-from-scratch-cn",
       "url": "https://github.com/datawhalechina/llms-from-scratch-cn",
@@ -801,7 +1042,7 @@
       "description": "",
       "updated_at": "2026-12-30T04:03:08Z",
       "created_at": "2026-12-02T08:43:59Z",
-      "downloads": 204,
+      "downloads": 195,
       "likes": 1,
       "pipeline_tag": "text-classification",
       "main": false
@@ -813,7 +1054,7 @@
       "url": "https://github.com/TT0518/terspike",
       "description": "KV-cache-free, multiplication-free Spiking-RWKV x BitNet b1.58 LLM & SpikeCore software-neuromorphic engine in pure Rust (Burn + CubeCL)",
       "updated_at": "2026-12-30T02:29:30Z",
-      "pushed_at": "2027-01-01T07:31:50Z",
+      "pushed_at": "2027-01-02T09:58:27Z",
       "created_at": "2026-12-30T01:50:46Z",
       "stars": 1,
       "forks": 0,
@@ -845,20 +1086,6 @@
       "created_at": "2026-12-29T23:45:39Z",
       "stars": 0,
       "forks": 0,
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
-      "id": "zaguk/RWKV4Anki",
-      "name": "zaguk/RWKV4Anki",
-      "url": "https://github.com/zaguk/RWKV4Anki",
-      "description": "",
-      "updated_at": "2026-12-29T20:26:29Z",
-      "pushed_at": "2026-12-24T06:22:57Z",
-      "created_at": "2026-07-18T05:26:56Z",
-      "stars": 143,
-      "forks": 7,
       "language": "Python",
       "archived": false
     },
@@ -1097,7 +1324,7 @@
       "description": "",
       "updated_at": "2026-12-28T09:52:24Z",
       "created_at": "2026-12-28T09:32:06Z",
-      "downloads": 50,
+      "downloads": 54,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1140,7 +1367,7 @@
       "description": "",
       "updated_at": "2026-12-28T08:51:08Z",
       "created_at": "2026-12-24T22:11:07Z",
-      "downloads": 101,
+      "downloads": 108,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1153,7 +1380,7 @@
       "description": "",
       "updated_at": "2026-12-28T08:50:53Z",
       "created_at": "2026-12-24T22:10:05Z",
-      "downloads": 161,
+      "downloads": 166,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1166,7 +1393,7 @@
       "description": "",
       "updated_at": "2026-12-28T08:50:39Z",
       "created_at": "2026-12-24T22:04:30Z",
-      "downloads": 105,
+      "downloads": 110,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1271,7 +1498,7 @@
       "description": "",
       "updated_at": "2026-12-28T01:01:01Z",
       "created_at": "2026-12-24T10:47:15Z",
-      "downloads": 2596,
+      "downloads": 2610,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1284,7 +1511,7 @@
       "description": "",
       "updated_at": "2026-12-27T19:50:40Z",
       "created_at": "2026-12-24T20:17:48Z",
-      "downloads": 153,
+      "downloads": 258,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -1311,7 +1538,7 @@
       "description": "",
       "updated_at": "2026-12-27T17:56:36Z",
       "created_at": "2026-12-27T15:56:44Z",
-      "downloads": 254,
+      "downloads": 388,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -1433,7 +1660,7 @@
       "url": "https://github.com/Liu-Xiaoyan97/iris-v2",
       "description": "Pure-Diagonal Multi-Slot Linear Recurrent Language Model (97.89 WikiText-2 PPL at 0.25B, -17.17 vs RWKV-7)",
       "updated_at": "2026-12-26T11:43:45Z",
-      "pushed_at": "2027-01-01T12:31:41Z",
+      "pushed_at": "2027-01-02T11:09:31Z",
       "created_at": "2026-12-26T11:34:53Z",
       "stars": 0,
       "forks": 0,
@@ -1501,7 +1728,7 @@
       "description": "",
       "updated_at": "2026-12-26T02:39:28Z",
       "created_at": "2026-12-24T05:47:57Z",
-      "downloads": 1189,
+      "downloads": 1191,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1540,7 +1767,7 @@
       "description": "",
       "updated_at": "2026-12-25T13:51:11Z",
       "created_at": "2026-12-12T22:16:21Z",
-      "downloads": 3941,
+      "downloads": 4099,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1583,7 +1810,7 @@
       "description": "",
       "updated_at": "2026-12-25T11:52:13Z",
       "created_at": "2026-12-12T19:38:31Z",
-      "downloads": 8245,
+      "downloads": 8417,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1596,7 +1823,7 @@
       "description": "",
       "updated_at": "2026-12-25T11:34:52Z",
       "created_at": "2026-12-16T06:35:58Z",
-      "downloads": 588,
+      "downloads": 589,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -1609,7 +1836,7 @@
       "description": "",
       "updated_at": "2026-12-25T10:13:27Z",
       "created_at": "2026-12-25T10:13:27Z",
-      "downloads": 853,
+      "downloads": 894,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1622,7 +1849,7 @@
       "description": "",
       "updated_at": "2026-12-25T10:12:38Z",
       "created_at": "2026-12-25T10:12:37Z",
-      "downloads": 796,
+      "downloads": 799,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1651,7 +1878,7 @@
       "description": "",
       "updated_at": "2026-12-25T08:57:13Z",
       "created_at": "2026-12-12T17:21:35Z",
-      "downloads": 2815,
+      "downloads": 2869,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1709,7 +1936,7 @@
       "description": "",
       "updated_at": "2026-12-25T04:46:31Z",
       "created_at": "2026-02-10T03:47:44Z",
-      "downloads": 986,
+      "downloads": 1035,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -1722,7 +1949,7 @@
       "description": "",
       "updated_at": "2026-12-25T04:32:53Z",
       "created_at": "2026-02-02T07:08:10Z",
-      "downloads": 1452,
+      "downloads": 1453,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -1740,32 +1967,6 @@
       "forks": 0,
       "language": "Python",
       "archived": false
-    },
-    {
-      "kind": "model",
-      "id": "litert-community/RWKV-7-World-0.1B-LiteRT",
-      "name": "litert-community/RWKV-7-World-0.1B-LiteRT",
-      "url": "https://huggingface.co/litert-community/RWKV-7-World-0.1B-LiteRT",
-      "description": "",
-      "updated_at": "2026-12-24T16:56:50Z",
-      "created_at": "2026-07-07T13:51:16Z",
-      "downloads": 141,
-      "likes": 1,
-      "pipeline_tag": "text-generation",
-      "main": false
-    },
-    {
-      "kind": "model",
-      "id": "litert-community/Vision-RWKV-S-LiteRT",
-      "name": "litert-community/Vision-RWKV-S-LiteRT",
-      "url": "https://huggingface.co/litert-community/Vision-RWKV-S-LiteRT",
-      "description": "",
-      "updated_at": "2026-12-24T16:56:26Z",
-      "created_at": "2026-07-08T07:14:31Z",
-      "downloads": 103,
-      "likes": 2,
-      "pipeline_tag": "image-classification",
-      "main": false
     },
     {
       "kind": "agent",
@@ -1805,7 +2006,7 @@
       "description": "",
       "updated_at": "2026-12-24T08:44:12Z",
       "created_at": "2026-12-24T08:26:41Z",
-      "downloads": 116,
+      "downloads": 118,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -1817,7 +2018,7 @@
       "url": "https://github.com/No-22-Github/dsh-rwkv-plugin",
       "description": "RWKV-7 G1 as a DeepSeek Harness model provider: continuation-based agent loop, output repairs, duplicate-call gate and forced closeout, with a settings page and raw traces.",
       "updated_at": "2026-12-24T07:10:45Z",
-      "pushed_at": "2026-12-31T09:28:06Z",
+      "pushed_at": "2027-01-02T09:30:46Z",
       "created_at": "2026-11-03T11:41:16Z",
       "stars": 4,
       "forks": 3,
@@ -1831,7 +2032,7 @@
       "url": "https://github.com/luminescentfrr/SegRWKV",
       "description": "Official repository for: *[SegRWKV: Fast and Accurate Biomedical Image Segmentation via a Receptance-Weighted Key-Value Network]",
       "updated_at": "2026-12-24T05:00:16Z",
-      "pushed_at": "2026-12-23T16:27:21Z",
+      "pushed_at": "2027-01-02T06:38:51Z",
       "created_at": "2025-09-01T10:05:56Z",
       "stars": 1,
       "forks": 0,
@@ -2050,7 +2251,7 @@
       "description": "",
       "updated_at": "2026-12-23T05:25:34Z",
       "created_at": "2026-12-19T11:18:05Z",
-      "downloads": 1299,
+      "downloads": 1301,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -2104,7 +2305,7 @@
       "url": "https://github.com/Nice0o0/RWKV-Full-Duplex",
       "description": "Real-time Full-Duplex Voice Interaction System powered by RWKV-7 (RWKV-Infer4CUDA) with Phase 2 L2 native turn-taking & local SenseVoice CTC",
       "updated_at": "2026-12-22T14:57:00Z",
-      "pushed_at": "2026-12-26T13:52:04Z",
+      "pushed_at": "2027-01-01T15:58:36Z",
       "created_at": "2026-12-16T04:33:26Z",
       "stars": 2,
       "forks": 0,
@@ -2473,7 +2674,7 @@
       "description": "",
       "updated_at": "2026-12-17T09:45:50Z",
       "created_at": "2026-12-12T18:12:22Z",
-      "downloads": 2087,
+      "downloads": 2094,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2809,19 +3010,6 @@
       "archived": false
     },
     {
-      "kind": "model",
-      "id": "rwkv-rs/rwkv7-g1-st",
-      "name": "rwkv-rs/rwkv7-g1-st",
-      "url": "https://huggingface.co/rwkv-rs/rwkv7-g1-st",
-      "description": "",
-      "updated_at": "2026-12-13T15:57:04Z",
-      "created_at": "2026-08-07T13:23:06Z",
-      "downloads": 0,
-      "likes": 0,
-      "pipeline_tag": "text-generation",
-      "main": false
-    },
-    {
       "kind": "repository",
       "id": "RWKV/RWKV-block",
       "name": "RWKV/RWKV-block",
@@ -2843,7 +3031,7 @@
       "description": "",
       "updated_at": "2026-12-12T21:48:28Z",
       "created_at": "2026-12-12T21:15:26Z",
-      "downloads": 114,
+      "downloads": 116,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2856,7 +3044,7 @@
       "description": "",
       "updated_at": "2026-12-12T21:10:33Z",
       "created_at": "2026-12-12T20:37:14Z",
-      "downloads": 605,
+      "downloads": 615,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2869,7 +3057,7 @@
       "description": "",
       "updated_at": "2026-12-12T19:34:24Z",
       "created_at": "2026-12-12T19:15:31Z",
-      "downloads": 116,
+      "downloads": 118,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2882,7 +3070,7 @@
       "description": "",
       "updated_at": "2026-12-12T19:12:45Z",
       "created_at": "2026-12-12T18:47:00Z",
-      "downloads": 568,
+      "downloads": 573,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2923,7 +3111,7 @@
       "description": "",
       "updated_at": "2026-12-12T18:10:39Z",
       "created_at": "2026-12-12T18:02:40Z",
-      "downloads": 109,
+      "downloads": 111,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2936,7 +3124,7 @@
       "description": "",
       "updated_at": "2026-12-12T18:01:24Z",
       "created_at": "2026-12-12T17:50:33Z",
-      "downloads": 266,
+      "downloads": 274,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2949,7 +3137,7 @@
       "description": "",
       "updated_at": "2026-12-12T17:20:45Z",
       "created_at": "2026-12-12T17:16:31Z",
-      "downloads": 97,
+      "downloads": 99,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -2962,7 +3150,7 @@
       "description": "",
       "updated_at": "2026-12-12T17:15:45Z",
       "created_at": "2026-12-12T17:08:47Z",
-      "downloads": 446,
+      "downloads": 453,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3351,7 +3539,7 @@
       "description": "",
       "updated_at": "2026-12-08T12:07:33Z",
       "created_at": "2025-03-18T09:13:00Z",
-      "downloads": 1120,
+      "downloads": 1142,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -3405,7 +3593,7 @@
       "description": "",
       "updated_at": "2026-12-07T15:39:13Z",
       "created_at": "2026-12-07T15:35:38Z",
-      "downloads": 26,
+      "downloads": 27,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -3708,7 +3896,7 @@
       "description": "",
       "updated_at": "2026-12-03T05:14:10Z",
       "created_at": "2026-12-02T08:46:44Z",
-      "downloads": 2749,
+      "downloads": 2751,
       "likes": 0,
       "pipeline_tag": "text-classification",
       "main": false
@@ -3823,7 +4011,7 @@
       "description": "",
       "updated_at": "2026-12-02T12:10:53Z",
       "created_at": "2026-11-28T12:45:47Z",
-      "downloads": 533,
+      "downloads": 298,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3878,7 +4066,7 @@
       "description": "",
       "updated_at": "2026-12-01T14:08:09Z",
       "created_at": "2026-12-01T12:09:08Z",
-      "downloads": 1715,
+      "downloads": 1586,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3891,7 +4079,7 @@
       "description": "",
       "updated_at": "2026-12-01T11:56:46Z",
       "created_at": "2026-12-01T11:19:21Z",
-      "downloads": 89,
+      "downloads": 81,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3904,7 +4092,7 @@
       "description": "",
       "updated_at": "2026-12-01T11:08:42Z",
       "created_at": "2026-12-01T10:23:20Z",
-      "downloads": 736,
+      "downloads": 702,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3931,7 +4119,7 @@
       "description": "",
       "updated_at": "2026-12-01T10:03:58Z",
       "created_at": "2026-12-01T08:54:39Z",
-      "downloads": 3654,
+      "downloads": 3552,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3958,7 +4146,7 @@
       "description": "",
       "updated_at": "2026-12-01T08:48:18Z",
       "created_at": "2026-12-01T08:26:35Z",
-      "downloads": 90,
+      "downloads": 82,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3971,7 +4159,7 @@
       "description": "",
       "updated_at": "2026-12-01T08:20:05Z",
       "created_at": "2026-12-01T07:47:55Z",
-      "downloads": 454,
+      "downloads": 430,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3984,7 +4172,7 @@
       "description": "",
       "updated_at": "2026-12-01T07:38:11Z",
       "created_at": "2026-12-01T07:15:30Z",
-      "downloads": 734,
+      "downloads": 634,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -3997,7 +4185,7 @@
       "description": "",
       "updated_at": "2026-12-01T07:12:55Z",
       "created_at": "2026-12-01T07:04:43Z",
-      "downloads": 78,
+      "downloads": 73,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -4010,7 +4198,7 @@
       "description": "",
       "updated_at": "2026-12-01T07:02:14Z",
       "created_at": "2026-12-01T06:49:28Z",
-      "downloads": 368,
+      "downloads": 358,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -4023,7 +4211,7 @@
       "description": "",
       "updated_at": "2026-12-01T06:42:12Z",
       "created_at": "2026-12-01T06:26:13Z",
-      "downloads": 778,
+      "downloads": 685,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -4036,7 +4224,7 @@
       "description": "",
       "updated_at": "2026-12-01T06:41:49Z",
       "created_at": "2026-12-01T06:12:55Z",
-      "downloads": 83,
+      "downloads": 77,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -4049,7 +4237,7 @@
       "description": "",
       "updated_at": "2026-12-01T06:23:20Z",
       "created_at": "2026-12-01T06:14:36Z",
-      "downloads": 492,
+      "downloads": 461,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -4252,7 +4440,7 @@
       "description": "",
       "updated_at": "2026-11-26T16:43:13Z",
       "created_at": "2026-11-26T16:20:50Z",
-      "downloads": 25,
+      "downloads": 24,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -4976,7 +5164,7 @@
       "url": "https://github.com/RWKV/rwkv-tracker",
       "description": "",
       "updated_at": "2026-11-12T13:59:29Z",
-      "pushed_at": "2026-12-31T12:33:14Z",
+      "pushed_at": "2027-01-01T13:00:09Z",
       "created_at": "2026-11-11T02:12:43Z",
       "stars": 0,
       "forks": 0,
@@ -5273,20 +5461,6 @@
       "pushed_at": "2026-12-12T16:39:17Z",
       "created_at": "2026-09-29T11:34:53Z",
       "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "kind": "repository",
-      "id": "Nice0o0/stateswap",
-      "name": "Nice0o0/stateswap",
-      "url": "https://github.com/Nice0o0/stateswap",
-      "description": "🐱 One RWKV-7 base, N personas: train each persona into a few-MB initial state (S0) and hot-swap it at serving time.API, WebUI, plus reproducible S0 research: phase transitions, persona anatomy, inheritance.",
-      "updated_at": "2026-11-10T09:58:52Z",
-      "pushed_at": "2026-12-12T11:02:19Z",
-      "created_at": "2026-08-30T15:28:20Z",
-      "stars": 1,
       "forks": 0,
       "language": "Python",
       "archived": false
@@ -5899,7 +6073,7 @@
       "description": "",
       "updated_at": "2026-11-03T04:23:24Z",
       "created_at": "2025-04-09T12:38:11Z",
-      "downloads": 210,
+      "downloads": 211,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -6374,7 +6548,7 @@
       "url": "https://github.com/yynil/rwkv-lewm",
       "description": "LeWorldModel-style latent world model with an RWKV-v7 trajectory dynamics backbone.",
       "updated_at": "2026-10-30T14:15:09Z",
-      "pushed_at": "2027-01-01T12:42:00Z",
+      "pushed_at": "2027-01-02T11:26:19Z",
       "created_at": "2026-10-30T13:52:02Z",
       "stars": 0,
       "forks": 0,
@@ -6655,7 +6829,7 @@
       "url": "https://github.com/RafaelUI/rwkv-metal",
       "description": "pip install rwkv-metal",
       "updated_at": "2026-10-25T16:48:12Z",
-      "pushed_at": "2026-12-31T17:51:49Z",
+      "pushed_at": "2027-01-01T15:56:59Z",
       "created_at": "2026-06-14T18:19:45Z",
       "stars": 5,
       "forks": 1,
@@ -9456,7 +9630,7 @@
       "description": "",
       "updated_at": "2026-09-01T12:59:25Z",
       "created_at": "2025-10-13T13:03:46Z",
-      "downloads": 2094,
+      "downloads": 2131,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -11822,7 +11996,7 @@
       "description": "",
       "updated_at": "2026-07-15T00:11:20Z",
       "created_at": "2024-06-12T09:37:48Z",
-      "downloads": 49235,
+      "downloads": 53790,
       "likes": 26,
       "pipeline_tag": null,
       "main": false
@@ -12110,20 +12284,6 @@
     },
     {
       "kind": "repository",
-      "id": "LuRenJiasWorld/RWKZ",
-      "name": "LuRenJiasWorld/RWKZ",
-      "url": "https://github.com/LuRenJiasWorld/RWKZ",
-      "description": "An open-source Rust implementation of Fabrice Bellard's ts_zip — lossless text compression powered by a tiny RWKV language model that understands what it reads. Apache 2.0 licensed.",
-      "updated_at": "2026-07-11T04:12:53Z",
-      "pushed_at": "2026-05-01T18:29:07Z",
-      "created_at": "2026-05-01T16:17:01Z",
-      "stars": 2,
-      "forks": 0,
-      "language": "Rust",
-      "archived": false
-    },
-    {
-      "kind": "repository",
       "id": "yuyi2439/mi-rwkv",
       "name": "yuyi2439/mi-rwkv",
       "url": "https://github.com/yuyi2439/mi-rwkv",
@@ -12354,7 +12514,7 @@
       "description": "",
       "updated_at": "2026-07-05T02:34:28Z",
       "created_at": "2023-07-15T07:57:58Z",
-      "downloads": 247,
+      "downloads": 255,
       "likes": 55,
       "pipeline_tag": null,
       "main": false
@@ -12367,7 +12527,7 @@
       "description": "",
       "updated_at": "2026-07-05T02:33:58Z",
       "created_at": "2023-07-27T11:40:44Z",
-      "downloads": 461,
+      "downloads": 529,
       "likes": 21,
       "pipeline_tag": null,
       "main": false
@@ -12380,7 +12540,7 @@
       "description": "",
       "updated_at": "2026-07-05T02:33:46Z",
       "created_at": "2024-04-30T05:19:47Z",
-      "downloads": 807,
+      "downloads": 810,
       "likes": 23,
       "pipeline_tag": null,
       "main": false
@@ -12393,7 +12553,7 @@
       "description": "",
       "updated_at": "2026-07-05T02:33:36Z",
       "created_at": "2024-11-28T11:09:44Z",
-      "downloads": 631,
+      "downloads": 697,
       "likes": 15,
       "pipeline_tag": null,
       "main": false
@@ -12406,7 +12566,7 @@
       "description": "",
       "updated_at": "2026-07-05T02:33:18Z",
       "created_at": "2025-05-26T02:11:19Z",
-      "downloads": 304,
+      "downloads": 303,
       "likes": 24,
       "pipeline_tag": null,
       "main": false
@@ -13081,7 +13241,7 @@
       "description": "",
       "updated_at": "2026-06-09T15:43:59Z",
       "created_at": "2026-03-20T15:18:07Z",
-      "downloads": 284,
+      "downloads": 282,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -13291,7 +13451,7 @@
       "description": "",
       "updated_at": "2026-05-31T08:57:57Z",
       "created_at": "2026-04-18T16:22:48Z",
-      "downloads": 713,
+      "downloads": 712,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -14160,7 +14320,7 @@
       "description": "",
       "updated_at": "2026-05-03T15:16:34Z",
       "created_at": "2026-04-25T10:53:45Z",
-      "downloads": 24,
+      "downloads": 26,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -14228,7 +14388,7 @@
       "description": "",
       "updated_at": "2026-05-01T17:29:48Z",
       "created_at": "2026-05-01T12:01:45Z",
-      "downloads": 927,
+      "downloads": 933,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -14415,7 +14575,7 @@
       "description": "",
       "updated_at": "2026-04-26T09:13:48Z",
       "created_at": "2026-04-25T15:13:54Z",
-      "downloads": 26,
+      "downloads": 28,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -14622,7 +14782,7 @@
       "description": "",
       "updated_at": "2026-04-21T08:23:05Z",
       "created_at": "2026-04-21T08:07:47Z",
-      "downloads": 128,
+      "downloads": 129,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -14635,7 +14795,7 @@
       "description": "",
       "updated_at": "2026-04-21T07:54:53Z",
       "created_at": "2026-04-21T07:18:39Z",
-      "downloads": 72,
+      "downloads": 76,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -14743,7 +14903,7 @@
       "description": "",
       "updated_at": "2026-04-20T05:37:33Z",
       "created_at": "2026-04-17T04:31:36Z",
-      "downloads": 103,
+      "downloads": 107,
       "likes": 6,
       "pipeline_tag": null,
       "main": false
@@ -14887,7 +15047,7 @@
       "description": "",
       "updated_at": "2026-04-15T10:25:58Z",
       "created_at": "2026-04-15T08:50:44Z",
-      "downloads": 214,
+      "downloads": 217,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -14927,7 +15087,7 @@
       "description": "",
       "updated_at": "2026-04-11T18:08:25Z",
       "created_at": "2026-04-11T17:56:55Z",
-      "downloads": 8,
+      "downloads": 11,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -14954,7 +15114,7 @@
       "description": "",
       "updated_at": "2026-04-10T20:04:55Z",
       "created_at": "2026-04-10T19:50:33Z",
-      "downloads": 27,
+      "downloads": 26,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -15135,7 +15295,7 @@
       "description": "",
       "updated_at": "2026-04-09T12:36:01Z",
       "created_at": "2026-04-09T11:53:42Z",
-      "downloads": 36,
+      "downloads": 38,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -15559,7 +15719,7 @@
       "description": "",
       "updated_at": "2026-03-26T02:00:11Z",
       "created_at": "2026-03-25T17:22:11Z",
-      "downloads": 1054,
+      "downloads": 1057,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -15572,7 +15732,7 @@
       "description": "",
       "updated_at": "2026-03-25T17:42:25Z",
       "created_at": "2026-03-25T15:51:19Z",
-      "downloads": 318,
+      "downloads": 315,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -15585,7 +15745,7 @@
       "description": "",
       "updated_at": "2026-03-25T06:40:15Z",
       "created_at": "2026-03-25T06:19:18Z",
-      "downloads": 228,
+      "downloads": 229,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -15704,7 +15864,7 @@
       "description": "",
       "updated_at": "2026-03-19T10:18:03Z",
       "created_at": "2026-03-09T08:31:00Z",
-      "downloads": 157,
+      "downloads": 161,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -15717,7 +15877,7 @@
       "description": "",
       "updated_at": "2026-03-19T10:17:32Z",
       "created_at": "2026-03-09T08:45:19Z",
-      "downloads": 240,
+      "downloads": 246,
       "likes": 6,
       "pipeline_tag": null,
       "main": false
@@ -15730,7 +15890,7 @@
       "description": "",
       "updated_at": "2026-03-19T10:17:00Z",
       "created_at": "2026-03-02T09:07:59Z",
-      "downloads": 133,
+      "downloads": 137,
       "likes": 6,
       "pipeline_tag": null,
       "main": false
@@ -15743,7 +15903,7 @@
       "description": "",
       "updated_at": "2026-03-19T09:56:31Z",
       "created_at": "2026-03-12T09:49:35Z",
-      "downloads": 405,
+      "downloads": 406,
       "likes": 5,
       "pipeline_tag": null,
       "main": false
@@ -15798,7 +15958,7 @@
       "description": "",
       "updated_at": "2026-03-18T00:27:53Z",
       "created_at": "2026-03-11T17:10:06Z",
-      "downloads": 36,
+      "downloads": 40,
       "likes": 6,
       "pipeline_tag": "text-generation",
       "main": false
@@ -15839,7 +15999,7 @@
       "description": "",
       "updated_at": "2026-03-15T23:32:58Z",
       "created_at": "2026-03-15T23:32:58Z",
-      "downloads": 82,
+      "downloads": 84,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -15882,7 +16042,7 @@
       "description": "",
       "updated_at": "2026-03-14T19:19:11Z",
       "created_at": "2026-03-14T19:19:10Z",
-      "downloads": 13,
+      "downloads": 16,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -16049,7 +16209,7 @@
       "description": "",
       "updated_at": "2026-03-05T10:43:34Z",
       "created_at": "2026-03-04T14:30:15Z",
-      "downloads": 5,
+      "downloads": 7,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -16156,7 +16316,7 @@
       "description": "",
       "updated_at": "2026-02-26T22:19:52Z",
       "created_at": "2026-02-26T22:19:42Z",
-      "downloads": 6,
+      "downloads": 8,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -16169,7 +16329,7 @@
       "description": "",
       "updated_at": "2026-02-26T22:19:22Z",
       "created_at": "2026-02-26T22:18:55Z",
-      "downloads": 6,
+      "downloads": 7,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -16380,7 +16540,7 @@
       "description": "",
       "updated_at": "2026-02-12T07:18:25Z",
       "created_at": "2026-02-12T05:15:42Z",
-      "downloads": 156,
+      "downloads": 161,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -16393,7 +16553,7 @@
       "description": "",
       "updated_at": "2026-02-12T06:48:50Z",
       "created_at": "2024-12-10T12:25:52Z",
-      "downloads": 12445,
+      "downloads": 2064,
       "likes": 109,
       "pipeline_tag": "text-generation",
       "main": false
@@ -16406,7 +16566,7 @@
       "description": "",
       "updated_at": "2026-02-12T02:08:52Z",
       "created_at": "2026-02-11T10:03:56Z",
-      "downloads": 31,
+      "downloads": 32,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -16489,7 +16649,7 @@
       "description": "",
       "updated_at": "2026-02-10T05:48:54Z",
       "created_at": "2026-02-02T07:08:29Z",
-      "downloads": 235,
+      "downloads": 211,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -16502,7 +16662,7 @@
       "description": "",
       "updated_at": "2026-02-10T05:48:45Z",
       "created_at": "2026-02-02T07:08:52Z",
-      "downloads": 143,
+      "downloads": 148,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -16515,7 +16675,7 @@
       "description": "",
       "updated_at": "2026-02-10T05:48:35Z",
       "created_at": "2026-02-02T07:09:18Z",
-      "downloads": 179,
+      "downloads": 180,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -16646,7 +16806,7 @@
       "description": "",
       "updated_at": "2026-02-03T12:33:20Z",
       "created_at": "2026-02-03T12:33:13Z",
-      "downloads": 23,
+      "downloads": 25,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -16673,7 +16833,7 @@
       "description": "",
       "updated_at": "2026-02-03T06:46:53Z",
       "created_at": "2026-02-02T13:36:15Z",
-      "downloads": 16,
+      "downloads": 17,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -16686,7 +16846,7 @@
       "description": "",
       "updated_at": "2026-02-03T02:56:58Z",
       "created_at": "2026-01-12T05:52:56Z",
-      "downloads": 875,
+      "downloads": 799,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -16775,7 +16935,7 @@
       "description": "",
       "updated_at": "2026-01-30T01:58:30Z",
       "created_at": "2026-01-12T08:24:04Z",
-      "downloads": 51,
+      "downloads": 53,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -16802,7 +16962,7 @@
       "description": "",
       "updated_at": "2026-01-27T20:45:34Z",
       "created_at": "2025-04-29T05:07:33Z",
-      "downloads": 339,
+      "downloads": 346,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -16815,7 +16975,7 @@
       "description": "",
       "updated_at": "2026-01-27T20:10:01Z",
       "created_at": "2025-04-30T04:00:08Z",
-      "downloads": 166,
+      "downloads": 167,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -16937,7 +17097,7 @@
       "description": "",
       "updated_at": "2026-01-24T02:33:21Z",
       "created_at": "2026-01-24T02:29:43Z",
-      "downloads": 11,
+      "downloads": 13,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -16950,7 +17110,7 @@
       "description": "",
       "updated_at": "2026-01-23T17:13:53Z",
       "created_at": "2023-11-15T06:39:18Z",
-      "downloads": 301,
+      "downloads": 298,
       "likes": 25,
       "pipeline_tag": "text-generation",
       "main": false
@@ -16986,7 +17146,7 @@
       "description": "",
       "updated_at": "2026-01-21T14:27:53Z",
       "created_at": "2026-01-18T13:35:55Z",
-      "downloads": 9,
+      "downloads": 12,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17163,7 +17323,7 @@
       "description": "",
       "updated_at": "2026-01-12T10:47:02Z",
       "created_at": "2026-01-12T10:02:54Z",
-      "downloads": 15,
+      "downloads": 16,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17189,7 +17349,7 @@
       "description": "",
       "updated_at": "2026-01-12T09:06:41Z",
       "created_at": "2026-01-12T09:06:34Z",
-      "downloads": 16,
+      "downloads": 18,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -17277,7 +17437,7 @@
       "description": "",
       "updated_at": "2026-01-08T05:59:39Z",
       "created_at": "2026-01-03T11:13:37Z",
-      "downloads": 23,
+      "downloads": 24,
       "likes": 9,
       "pipeline_tag": null,
       "main": false
@@ -17325,7 +17485,7 @@
       "description": "",
       "updated_at": "2026-01-04T13:11:10Z",
       "created_at": "2026-01-03T15:17:43Z",
-      "downloads": 1067,
+      "downloads": 1075,
       "likes": 7,
       "pipeline_tag": null,
       "main": false
@@ -17338,7 +17498,7 @@
       "description": "",
       "updated_at": "2026-01-04T07:24:04Z",
       "created_at": "2026-01-04T03:47:54Z",
-      "downloads": 110,
+      "downloads": 113,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -17351,7 +17511,7 @@
       "description": "",
       "updated_at": "2026-01-04T07:03:29Z",
       "created_at": "2026-01-04T02:37:39Z",
-      "downloads": 81,
+      "downloads": 88,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -17377,7 +17537,7 @@
       "description": "",
       "updated_at": "2026-01-03T06:54:19Z",
       "created_at": "2026-01-02T13:05:30Z",
-      "downloads": 934,
+      "downloads": 941,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -17404,7 +17564,7 @@
       "description": "",
       "updated_at": "2026-01-02T07:07:55Z",
       "created_at": "2026-01-01T19:43:57Z",
-      "downloads": 895,
+      "downloads": 898,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -17417,7 +17577,7 @@
       "description": "",
       "updated_at": "2025-12-29T22:48:29Z",
       "created_at": "2025-12-27T21:43:58Z",
-      "downloads": 947,
+      "downloads": 948,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -17430,7 +17590,7 @@
       "description": "",
       "updated_at": "2025-12-29T22:40:17Z",
       "created_at": "2025-12-29T12:58:35Z",
-      "downloads": 14,
+      "downloads": 17,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17471,7 +17631,7 @@
       "description": "",
       "updated_at": "2025-12-28T09:40:02Z",
       "created_at": "2025-12-26T19:55:08Z",
-      "downloads": 16,
+      "downloads": 17,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17596,7 +17756,7 @@
       "description": "",
       "updated_at": "2025-12-22T11:35:11Z",
       "created_at": "2025-12-22T10:15:30Z",
-      "downloads": 133,
+      "downloads": 135,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17664,7 +17824,7 @@
       "description": "",
       "updated_at": "2025-12-14T22:20:13Z",
       "created_at": "2025-12-14T22:07:53Z",
-      "downloads": 10,
+      "downloads": 13,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -17677,7 +17837,7 @@
       "description": "",
       "updated_at": "2025-12-14T09:05:48Z",
       "created_at": "2025-07-23T14:42:48Z",
-      "downloads": 274,
+      "downloads": 265,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17784,7 +17944,7 @@
       "description": "",
       "updated_at": "2025-12-09T05:50:07Z",
       "created_at": "2025-12-09T04:02:25Z",
-      "downloads": 115,
+      "downloads": 118,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17896,7 +18056,7 @@
       "description": "",
       "updated_at": "2025-12-06T08:23:50Z",
       "created_at": "2025-12-05T14:03:16Z",
-      "downloads": 16,
+      "downloads": 19,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17923,7 +18083,7 @@
       "description": "",
       "updated_at": "2025-12-04T14:35:11Z",
       "created_at": "2025-12-04T13:28:17Z",
-      "downloads": 6,
+      "downloads": 8,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -17936,7 +18096,7 @@
       "description": "",
       "updated_at": "2025-12-04T10:42:08Z",
       "created_at": "2025-12-03T06:18:19Z",
-      "downloads": 142,
+      "downloads": 149,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -17949,7 +18109,7 @@
       "description": "",
       "updated_at": "2025-12-04T10:41:58Z",
       "created_at": "2025-12-04T09:24:56Z",
-      "downloads": 167,
+      "downloads": 173,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18284,7 +18444,7 @@
       "description": "",
       "updated_at": "2025-11-19T09:52:05Z",
       "created_at": "2025-11-19T08:22:50Z",
-      "downloads": 114,
+      "downloads": 115,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18311,7 +18471,7 @@
       "description": "",
       "updated_at": "2025-11-18T03:56:41Z",
       "created_at": "2025-10-31T06:28:22Z",
-      "downloads": 116,
+      "downloads": 120,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18324,7 +18484,7 @@
       "description": "",
       "updated_at": "2025-11-18T03:56:29Z",
       "created_at": "2025-11-17T10:53:37Z",
-      "downloads": 165,
+      "downloads": 168,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -18337,7 +18497,7 @@
       "description": "",
       "updated_at": "2025-11-18T03:56:16Z",
       "created_at": "2025-11-05T04:30:43Z",
-      "downloads": 122,
+      "downloads": 137,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18376,7 +18536,7 @@
       "description": "",
       "updated_at": "2025-11-17T05:02:06Z",
       "created_at": "2025-11-17T04:50:51Z",
-      "downloads": 69,
+      "downloads": 35,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -18598,7 +18758,7 @@
       "description": "",
       "updated_at": "2025-11-04T08:04:36Z",
       "created_at": "2025-11-01T11:18:37Z",
-      "downloads": 120,
+      "downloads": 121,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18690,7 +18850,7 @@
       "description": "",
       "updated_at": "2025-10-28T21:49:16Z",
       "created_at": "2025-10-23T17:35:30Z",
-      "downloads": 970,
+      "downloads": 971,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -18744,7 +18904,7 @@
       "description": "",
       "updated_at": "2025-10-27T21:47:42Z",
       "created_at": "2025-10-27T20:04:31Z",
-      "downloads": 1021,
+      "downloads": 1025,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -18797,7 +18957,7 @@
       "description": "",
       "updated_at": "2025-10-26T01:17:28Z",
       "created_at": "2025-10-25T16:10:39Z",
-      "downloads": 845,
+      "downloads": 852,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18884,7 +19044,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:45:51Z",
       "created_at": "2025-10-16T03:30:09Z",
-      "downloads": 67,
+      "downloads": 70,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -18897,7 +19057,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:34:54Z",
       "created_at": "2025-09-26T09:04:29Z",
-      "downloads": 111,
+      "downloads": 114,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -18910,7 +19070,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:34:35Z",
       "created_at": "2025-09-26T10:21:31Z",
-      "downloads": 91,
+      "downloads": 92,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -18923,7 +19083,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:34:24Z",
       "created_at": "2025-09-26T08:47:29Z",
-      "downloads": 111,
+      "downloads": 113,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -18936,7 +19096,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:34:12Z",
       "created_at": "2025-09-26T09:04:13Z",
-      "downloads": 151,
+      "downloads": 152,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -18949,7 +19109,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:33:44Z",
       "created_at": "2025-09-26T09:27:52Z",
-      "downloads": 106,
+      "downloads": 108,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -18962,7 +19122,7 @@
       "description": "",
       "updated_at": "2025-10-16T03:32:30Z",
       "created_at": "2025-10-14T03:16:00Z",
-      "downloads": 111,
+      "downloads": 112,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -18975,7 +19135,7 @@
       "description": "",
       "updated_at": "2025-10-15T02:21:37Z",
       "created_at": "2025-10-13T09:51:12Z",
-      "downloads": 14,
+      "downloads": 16,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -19056,7 +19216,7 @@
       "description": "",
       "updated_at": "2025-10-10T03:10:10Z",
       "created_at": "2025-10-09T20:47:12Z",
-      "downloads": 6,
+      "downloads": 7,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19106,7 +19266,7 @@
       "description": "",
       "updated_at": "2025-10-07T18:37:33Z",
       "created_at": "2025-10-03T20:42:51Z",
-      "downloads": 22,
+      "downloads": 23,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -19147,7 +19307,7 @@
       "description": "",
       "updated_at": "2025-10-02T15:18:24Z",
       "created_at": "2025-10-01T16:35:49Z",
-      "downloads": 14,
+      "downloads": 15,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -19160,7 +19320,7 @@
       "description": "",
       "updated_at": "2025-10-01T11:53:02Z",
       "created_at": "2025-10-01T11:52:08Z",
-      "downloads": 8,
+      "downloads": 11,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -19186,7 +19346,7 @@
       "description": "",
       "updated_at": "2025-09-27T23:12:22Z",
       "created_at": "2025-07-25T02:58:39Z",
-      "downloads": 5098,
+      "downloads": 5103,
       "likes": 6,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19199,7 +19359,7 @@
       "description": "",
       "updated_at": "2025-09-27T19:21:35Z",
       "created_at": "2025-04-25T18:13:17Z",
-      "downloads": 67,
+      "downloads": 73,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19264,7 +19424,7 @@
       "description": "",
       "updated_at": "2025-09-27T19:19:27Z",
       "created_at": "2025-04-23T19:16:22Z",
-      "downloads": 96,
+      "downloads": 101,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19315,7 +19475,7 @@
       "description": "",
       "updated_at": "2025-09-26T10:08:14Z",
       "created_at": "2025-09-26T10:00:45Z",
-      "downloads": 161,
+      "downloads": 170,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19328,7 +19488,7 @@
       "description": "",
       "updated_at": "2025-09-25T18:11:00Z",
       "created_at": "2025-09-25T17:50:48Z",
-      "downloads": 522,
+      "downloads": 523,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19341,7 +19501,7 @@
       "description": "",
       "updated_at": "2025-09-25T13:58:36Z",
       "created_at": "2025-09-25T13:57:07Z",
-      "downloads": 10,
+      "downloads": 13,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19354,7 +19514,7 @@
       "description": "",
       "updated_at": "2025-09-25T09:49:33Z",
       "created_at": "2025-09-25T09:49:02Z",
-      "downloads": 40,
+      "downloads": 45,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19367,7 +19527,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:44:38Z",
       "created_at": "2025-07-25T03:37:58Z",
-      "downloads": 1357,
+      "downloads": 1356,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19380,7 +19540,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:44:37Z",
       "created_at": "2025-07-25T02:31:41Z",
-      "downloads": 1122,
+      "downloads": 1111,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19393,7 +19553,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:44:36Z",
       "created_at": "2025-07-24T19:57:31Z",
-      "downloads": 1033,
+      "downloads": 1027,
       "likes": 6,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19406,7 +19566,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:41:27Z",
       "created_at": "2025-03-21T03:09:13Z",
-      "downloads": 515,
+      "downloads": 530,
       "likes": 22,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19419,7 +19579,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:41:18Z",
       "created_at": "2025-03-18T09:56:18Z",
-      "downloads": 1246,
+      "downloads": 1252,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19432,7 +19592,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:41:17Z",
       "created_at": "2025-03-18T09:10:04Z",
-      "downloads": 956,
+      "downloads": 991,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19445,7 +19605,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:41:17Z",
       "created_at": "2025-03-18T08:04:12Z",
-      "downloads": 1267,
+      "downloads": 1272,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19458,7 +19618,7 @@
       "description": "",
       "updated_at": "2025-09-24T15:41:16Z",
       "created_at": "2025-03-18T06:09:18Z",
-      "downloads": 1577,
+      "downloads": 1586,
       "likes": 5,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19560,7 +19720,7 @@
       "description": "",
       "updated_at": "2025-09-20T21:07:51Z",
       "created_at": "2025-09-20T21:07:48Z",
-      "downloads": 10,
+      "downloads": 11,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19573,7 +19733,7 @@
       "description": "",
       "updated_at": "2025-09-20T20:56:10Z",
       "created_at": "2025-09-20T20:36:04Z",
-      "downloads": 7,
+      "downloads": 8,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19647,7 +19807,7 @@
       "description": "",
       "updated_at": "2025-09-15T08:52:45Z",
       "created_at": "2025-09-15T08:50:54Z",
-      "downloads": 80,
+      "downloads": 82,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19660,7 +19820,7 @@
       "description": "",
       "updated_at": "2025-09-15T08:48:44Z",
       "created_at": "2025-09-15T08:47:47Z",
-      "downloads": 97,
+      "downloads": 102,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -19781,7 +19941,7 @@
       "description": "",
       "updated_at": "2025-09-04T21:26:19Z",
       "created_at": "2025-09-04T21:17:30Z",
-      "downloads": 246,
+      "downloads": 262,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -19794,7 +19954,7 @@
       "description": "",
       "updated_at": "2025-09-04T21:23:55Z",
       "created_at": "2025-09-04T21:22:00Z",
-      "downloads": 133,
+      "downloads": 151,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -19807,7 +19967,7 @@
       "description": "",
       "updated_at": "2025-09-04T21:19:44Z",
       "created_at": "2025-09-04T21:15:59Z",
-      "downloads": 232,
+      "downloads": 226,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -19902,7 +20062,7 @@
       "description": "",
       "updated_at": "2025-08-30T10:12:30Z",
       "created_at": "2025-08-30T10:07:39Z",
-      "downloads": 57,
+      "downloads": 59,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20214,7 +20374,7 @@
       "description": "",
       "updated_at": "2025-08-06T05:10:50Z",
       "created_at": "2025-03-24T16:43:10Z",
-      "downloads": 140,
+      "downloads": 141,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20240,7 +20400,7 @@
       "description": "",
       "updated_at": "2025-08-06T05:10:29Z",
       "created_at": "2025-05-19T18:55:26Z",
-      "downloads": 104,
+      "downloads": 100,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20253,7 +20413,7 @@
       "description": "",
       "updated_at": "2025-08-06T05:10:12Z",
       "created_at": "2025-07-22T15:17:13Z",
-      "downloads": 279,
+      "downloads": 287,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20280,7 +20440,7 @@
       "description": "",
       "updated_at": "2025-08-05T12:35:24Z",
       "created_at": "2025-08-04T11:04:44Z",
-      "downloads": 895,
+      "downloads": 1306,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -20389,7 +20549,7 @@
       "description": "",
       "updated_at": "2025-07-23T16:25:26Z",
       "created_at": "2025-07-23T06:14:34Z",
-      "downloads": 923,
+      "downloads": 1073,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -20402,7 +20562,7 @@
       "description": "",
       "updated_at": "2025-07-23T14:58:21Z",
       "created_at": "2025-03-17T00:14:34Z",
-      "downloads": 56,
+      "downloads": 61,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20415,7 +20575,7 @@
       "description": "",
       "updated_at": "2025-07-23T14:57:56Z",
       "created_at": "2025-03-17T00:14:18Z",
-      "downloads": 64,
+      "downloads": 69,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20441,7 +20601,7 @@
       "description": "",
       "updated_at": "2025-07-23T06:51:54Z",
       "created_at": "2025-07-23T03:08:11Z",
-      "downloads": 711,
+      "downloads": 715,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20468,7 +20628,7 @@
       "description": "",
       "updated_at": "2025-07-23T00:03:39Z",
       "created_at": "2025-03-17T00:11:49Z",
-      "downloads": 178,
+      "downloads": 184,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20481,7 +20641,7 @@
       "description": "",
       "updated_at": "2025-07-23T00:03:18Z",
       "created_at": "2025-03-17T00:10:39Z",
-      "downloads": 124,
+      "downloads": 131,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20494,7 +20654,7 @@
       "description": "",
       "updated_at": "2025-07-23T00:02:57Z",
       "created_at": "2025-03-17T00:06:51Z",
-      "downloads": 435,
+      "downloads": 598,
       "likes": 19,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20507,7 +20667,7 @@
       "description": "",
       "updated_at": "2025-07-22T23:56:54Z",
       "created_at": "2025-03-17T00:09:52Z",
-      "downloads": 219,
+      "downloads": 224,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20534,7 +20694,7 @@
       "description": "",
       "updated_at": "2025-07-21T12:55:48Z",
       "created_at": "2025-05-19T19:56:49Z",
-      "downloads": 827,
+      "downloads": 828,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20547,7 +20707,7 @@
       "description": "",
       "updated_at": "2025-07-21T10:41:05Z",
       "created_at": "2025-05-05T12:43:57Z",
-      "downloads": 821,
+      "downloads": 824,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20560,7 +20720,7 @@
       "description": "",
       "updated_at": "2025-07-21T09:55:14Z",
       "created_at": "2025-03-25T03:16:27Z",
-      "downloads": 820,
+      "downloads": 823,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20573,7 +20733,7 @@
       "description": "",
       "updated_at": "2025-07-21T09:05:10Z",
       "created_at": "2025-03-20T06:47:32Z",
-      "downloads": 156,
+      "downloads": 158,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20723,7 +20883,7 @@
       "description": "",
       "updated_at": "2025-07-03T10:56:17Z",
       "created_at": "2025-07-03T07:57:40Z",
-      "downloads": 3226,
+      "downloads": 2979,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -20736,7 +20896,7 @@
       "description": "",
       "updated_at": "2025-07-03T07:25:04Z",
       "created_at": "2025-07-03T04:13:56Z",
-      "downloads": 2338,
+      "downloads": 2364,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -20930,7 +21090,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:18:18Z",
       "created_at": "2025-06-04T17:19:18Z",
-      "downloads": 13,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20956,7 +21116,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:17:54Z",
       "created_at": "2025-06-04T16:08:08Z",
-      "downloads": 14,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20969,7 +21129,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:17:40Z",
       "created_at": "2025-06-04T15:41:12Z",
-      "downloads": 10,
+      "downloads": 13,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20982,7 +21142,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:17:29Z",
       "created_at": "2025-06-04T15:39:40Z",
-      "downloads": 11,
+      "downloads": 12,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -20995,7 +21155,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:17:16Z",
       "created_at": "2025-06-04T15:37:49Z",
-      "downloads": 9,
+      "downloads": 10,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21008,7 +21168,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:16:52Z",
       "created_at": "2025-06-04T15:36:10Z",
-      "downloads": 10,
+      "downloads": 11,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21021,7 +21181,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:16:28Z",
       "created_at": "2025-06-04T15:34:58Z",
-      "downloads": 14,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21034,7 +21194,7 @@
       "description": "",
       "updated_at": "2025-06-16T14:16:15Z",
       "created_at": "2025-06-04T15:34:16Z",
-      "downloads": 14,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21159,7 +21319,7 @@
       "description": "",
       "updated_at": "2025-06-06T14:32:12Z",
       "created_at": "2025-03-20T06:47:12Z",
-      "downloads": 123,
+      "downloads": 125,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21172,7 +21332,7 @@
       "description": "",
       "updated_at": "2025-06-06T12:40:32Z",
       "created_at": "2025-03-20T06:46:58Z",
-      "downloads": 263,
+      "downloads": 264,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21185,7 +21345,7 @@
       "description": "",
       "updated_at": "2025-06-06T12:34:00Z",
       "created_at": "2025-03-20T06:45:32Z",
-      "downloads": 1570,
+      "downloads": 1576,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21198,7 +21358,7 @@
       "description": "",
       "updated_at": "2025-06-06T10:57:55Z",
       "created_at": "2025-03-20T06:46:24Z",
-      "downloads": 822,
+      "downloads": 823,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21454,7 +21614,7 @@
       "description": "",
       "updated_at": "2025-05-20T20:14:12Z",
       "created_at": "2025-05-20T09:07:55Z",
-      "downloads": 765,
+      "downloads": 761,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -21492,7 +21652,7 @@
       "description": "",
       "updated_at": "2025-05-20T06:17:06Z",
       "created_at": "2025-05-20T05:55:28Z",
-      "downloads": 467,
+      "downloads": 485,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -21612,7 +21772,7 @@
       "description": "",
       "updated_at": "2025-05-11T14:38:36Z",
       "created_at": "2025-01-26T14:16:08Z",
-      "downloads": 106,
+      "downloads": 100,
       "likes": 20,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21625,7 +21785,7 @@
       "description": "",
       "updated_at": "2025-05-11T14:29:07Z",
       "created_at": "2025-01-29T13:52:47Z",
-      "downloads": 53,
+      "downloads": 55,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21664,7 +21824,7 @@
       "description": "",
       "updated_at": "2025-05-11T14:27:29Z",
       "created_at": "2025-04-01T08:33:11Z",
-      "downloads": 29,
+      "downloads": 31,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -21677,7 +21837,7 @@
       "description": "",
       "updated_at": "2025-05-11T14:26:46Z",
       "created_at": "2025-02-07T10:50:00Z",
-      "downloads": 265,
+      "downloads": 266,
       "likes": 7,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21690,7 +21850,7 @@
       "description": "",
       "updated_at": "2025-05-11T14:24:55Z",
       "created_at": "2025-02-07T12:09:47Z",
-      "downloads": 83,
+      "downloads": 84,
       "likes": 14,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21752,7 +21912,7 @@
       "description": "",
       "updated_at": "2025-05-07T14:39:47Z",
       "created_at": "2025-02-11T08:18:17Z",
-      "downloads": 176,
+      "downloads": 186,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21765,7 +21925,7 @@
       "description": "",
       "updated_at": "2025-05-07T14:39:44Z",
       "created_at": "2025-01-28T15:17:08Z",
-      "downloads": 506,
+      "downloads": 504,
       "likes": 10,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21778,7 +21938,7 @@
       "description": "",
       "updated_at": "2025-05-07T14:39:43Z",
       "created_at": "2025-01-28T14:36:46Z",
-      "downloads": 128,
+      "downloads": 135,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21791,7 +21951,7 @@
       "description": "",
       "updated_at": "2025-05-07T14:39:40Z",
       "created_at": "2025-03-13T08:22:10Z",
-      "downloads": 185,
+      "downloads": 187,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -21804,7 +21964,7 @@
       "description": "",
       "updated_at": "2025-05-05T19:03:33Z",
       "created_at": "2025-05-05T19:01:29Z",
-      "downloads": 197,
+      "downloads": 198,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22017,7 +22177,7 @@
       "description": "",
       "updated_at": "2025-04-15T20:05:24Z",
       "created_at": "2025-04-15T19:05:18Z",
-      "downloads": 864,
+      "downloads": 875,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22030,7 +22190,7 @@
       "description": "",
       "updated_at": "2025-04-15T19:45:02Z",
       "created_at": "2025-04-15T19:04:56Z",
-      "downloads": 786,
+      "downloads": 783,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22043,7 +22203,7 @@
       "description": "",
       "updated_at": "2025-04-14T16:48:37Z",
       "created_at": "2025-04-10T07:50:25Z",
-      "downloads": 405,
+      "downloads": 433,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22056,7 +22216,7 @@
       "description": "",
       "updated_at": "2025-04-14T16:34:36Z",
       "created_at": "2025-04-10T07:51:26Z",
-      "downloads": 1142,
+      "downloads": 1168,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22069,7 +22229,7 @@
       "description": "",
       "updated_at": "2025-04-14T16:33:16Z",
       "created_at": "2025-04-10T07:51:58Z",
-      "downloads": 1110,
+      "downloads": 1086,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22082,7 +22242,7 @@
       "description": "",
       "updated_at": "2025-04-14T16:19:19Z",
       "created_at": "2025-03-16T17:37:37Z",
-      "downloads": 874,
+      "downloads": 878,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -22095,7 +22255,7 @@
       "description": "",
       "updated_at": "2025-04-14T16:17:25Z",
       "created_at": "2025-03-16T17:34:02Z",
-      "downloads": 421,
+      "downloads": 423,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -22121,7 +22281,7 @@
       "description": "",
       "updated_at": "2025-04-14T10:45:43Z",
       "created_at": "2025-04-10T07:49:39Z",
-      "downloads": 1019,
+      "downloads": 1005,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22255,7 +22415,7 @@
       "description": "",
       "updated_at": "2025-04-04T19:14:18Z",
       "created_at": "2025-04-04T06:45:23Z",
-      "downloads": 1061,
+      "downloads": 1361,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -22303,7 +22463,7 @@
       "description": "",
       "updated_at": "2025-03-31T11:10:56Z",
       "created_at": "2025-03-31T10:54:47Z",
-      "downloads": 525,
+      "downloads": 509,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22468,7 +22628,7 @@
       "description": "",
       "updated_at": "2025-03-25T00:10:00Z",
       "created_at": "2025-03-25T00:06:12Z",
-      "downloads": 263,
+      "downloads": 271,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22625,7 +22785,7 @@
       "description": "",
       "updated_at": "2025-03-18T10:21:07Z",
       "created_at": "2025-03-18T09:21:29Z",
-      "downloads": 453,
+      "downloads": 472,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -22638,7 +22798,7 @@
       "description": "",
       "updated_at": "2025-03-18T10:18:33Z",
       "created_at": "2025-03-18T09:49:56Z",
-      "downloads": 366,
+      "downloads": 365,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22651,7 +22811,7 @@
       "description": "",
       "updated_at": "2025-03-18T10:02:45Z",
       "created_at": "2025-03-18T09:16:35Z",
-      "downloads": 335,
+      "downloads": 337,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22664,7 +22824,7 @@
       "description": "",
       "updated_at": "2025-03-18T09:50:17Z",
       "created_at": "2025-03-18T09:10:35Z",
-      "downloads": 215,
+      "downloads": 206,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22677,7 +22837,7 @@
       "description": "",
       "updated_at": "2025-03-18T09:41:03Z",
       "created_at": "2025-03-18T09:38:01Z",
-      "downloads": 536,
+      "downloads": 543,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22690,7 +22850,7 @@
       "description": "",
       "updated_at": "2025-03-18T09:25:54Z",
       "created_at": "2025-03-18T09:18:29Z",
-      "downloads": 598,
+      "downloads": 602,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22703,7 +22863,7 @@
       "description": "",
       "updated_at": "2025-03-18T09:24:22Z",
       "created_at": "2025-03-18T09:13:26Z",
-      "downloads": 286,
+      "downloads": 267,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -22716,7 +22876,7 @@
       "description": "",
       "updated_at": "2025-03-18T09:20:42Z",
       "created_at": "2025-03-18T09:15:16Z",
-      "downloads": 601,
+      "downloads": 617,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22729,7 +22889,7 @@
       "description": "",
       "updated_at": "2025-03-18T09:18:46Z",
       "created_at": "2025-03-18T09:12:30Z",
-      "downloads": 163,
+      "downloads": 162,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22742,7 +22902,7 @@
       "description": "",
       "updated_at": "2025-03-18T04:55:51Z",
       "created_at": "2025-03-18T04:49:19Z",
-      "downloads": 207,
+      "downloads": 206,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -22755,7 +22915,7 @@
       "description": "",
       "updated_at": "2025-03-18T03:19:41Z",
       "created_at": "2025-03-18T03:13:13Z",
-      "downloads": 226,
+      "downloads": 224,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -22768,7 +22928,7 @@
       "description": "",
       "updated_at": "2025-03-18T03:14:27Z",
       "created_at": "2025-03-18T02:51:42Z",
-      "downloads": 444,
+      "downloads": 438,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -22860,7 +23020,7 @@
       "description": "",
       "updated_at": "2025-03-14T18:56:02Z",
       "created_at": "2025-03-14T18:55:35Z",
-      "downloads": 8,
+      "downloads": 9,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23049,7 +23209,7 @@
       "description": "",
       "updated_at": "2025-03-09T13:32:51Z",
       "created_at": "2025-01-08T05:58:26Z",
-      "downloads": 511,
+      "downloads": 508,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -23062,7 +23222,7 @@
       "description": "",
       "updated_at": "2025-03-09T13:32:23Z",
       "created_at": "2024-12-18T00:49:35Z",
-      "downloads": 187,
+      "downloads": 183,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -23088,7 +23248,7 @@
       "description": "",
       "updated_at": "2025-03-09T13:32:13Z",
       "created_at": "2025-01-02T01:57:31Z",
-      "downloads": 395,
+      "downloads": 396,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -23101,7 +23261,7 @@
       "description": "",
       "updated_at": "2025-03-09T13:32:07Z",
       "created_at": "2025-01-01T13:28:05Z",
-      "downloads": 458,
+      "downloads": 462,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -23127,7 +23287,7 @@
       "description": "",
       "updated_at": "2025-03-09T12:09:20Z",
       "created_at": "2025-03-09T12:05:47Z",
-      "downloads": 8,
+      "downloads": 14,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23252,7 +23412,7 @@
       "description": "",
       "updated_at": "2025-03-06T02:03:04Z",
       "created_at": "2025-03-06T01:51:31Z",
-      "downloads": 26,
+      "downloads": 27,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23265,7 +23425,7 @@
       "description": "",
       "updated_at": "2025-03-02T06:13:32Z",
       "created_at": "2025-03-02T06:12:59Z",
-      "downloads": 27,
+      "downloads": 30,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -23315,7 +23475,7 @@
       "description": "",
       "updated_at": "2025-02-26T19:55:54Z",
       "created_at": "2025-02-26T19:51:58Z",
-      "downloads": 7,
+      "downloads": 12,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -23656,7 +23816,7 @@
       "description": "",
       "updated_at": "2025-02-05T02:31:38Z",
       "created_at": "2025-02-04T14:07:55Z",
-      "downloads": 1833,
+      "downloads": 1842,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -23682,7 +23842,7 @@
       "description": "",
       "updated_at": "2025-02-04T08:01:07Z",
       "created_at": "2025-02-04T03:20:40Z",
-      "downloads": 598,
+      "downloads": 612,
       "likes": 6,
       "pipeline_tag": null,
       "main": false
@@ -23695,7 +23855,7 @@
       "description": "",
       "updated_at": "2025-02-03T18:37:59Z",
       "created_at": "2025-02-03T18:35:06Z",
-      "downloads": 7,
+      "downloads": 10,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23708,7 +23868,7 @@
       "description": "",
       "updated_at": "2025-02-03T11:08:27Z",
       "created_at": "2025-02-01T15:41:07Z",
-      "downloads": 522,
+      "downloads": 533,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -23734,7 +23894,7 @@
       "description": "",
       "updated_at": "2025-02-02T15:12:21Z",
       "created_at": "2024-12-18T17:30:41Z",
-      "downloads": 18,
+      "downloads": 21,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23747,7 +23907,7 @@
       "description": "",
       "updated_at": "2025-02-02T15:11:59Z",
       "created_at": "2024-12-18T17:30:51Z",
-      "downloads": 15,
+      "downloads": 19,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23773,7 +23933,7 @@
       "description": "",
       "updated_at": "2025-02-01T20:35:10Z",
       "created_at": "2025-02-01T20:27:54Z",
-      "downloads": 9,
+      "downloads": 10,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23786,7 +23946,7 @@
       "description": "",
       "updated_at": "2025-02-01T13:46:52Z",
       "created_at": "2025-01-27T04:04:48Z",
-      "downloads": 1820,
+      "downloads": 1806,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -23799,7 +23959,7 @@
       "description": "",
       "updated_at": "2025-01-30T01:51:31Z",
       "created_at": "2025-01-21T06:16:59Z",
-      "downloads": 609,
+      "downloads": 613,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -23812,7 +23972,7 @@
       "description": "",
       "updated_at": "2025-01-30T01:51:10Z",
       "created_at": "2024-12-28T04:29:14Z",
-      "downloads": 497,
+      "downloads": 500,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -23903,7 +24063,7 @@
       "description": "",
       "updated_at": "2025-01-28T12:04:12Z",
       "created_at": "2025-01-28T08:49:04Z",
-      "downloads": 6,
+      "downloads": 8,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23916,7 +24076,7 @@
       "description": "",
       "updated_at": "2025-01-28T09:01:29Z",
       "created_at": "2025-01-28T08:55:44Z",
-      "downloads": 16,
+      "downloads": 20,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -23929,7 +24089,7 @@
       "description": "",
       "updated_at": "2025-01-28T08:39:50Z",
       "created_at": "2025-01-28T08:18:41Z",
-      "downloads": 12,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24004,7 +24164,7 @@
       "description": "",
       "updated_at": "2025-01-21T06:18:21Z",
       "created_at": "2024-12-30T00:48:07Z",
-      "downloads": 10,
+      "downloads": 14,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24125,7 +24285,7 @@
       "description": "",
       "updated_at": "2025-01-10T21:24:32Z",
       "created_at": "2025-01-10T20:31:51Z",
-      "downloads": 258,
+      "downloads": 266,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -24138,7 +24298,7 @@
       "description": "",
       "updated_at": "2025-01-10T21:09:00Z",
       "created_at": "2024-11-17T12:50:54Z",
-      "downloads": 693,
+      "downloads": 680,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -24151,7 +24311,7 @@
       "description": "",
       "updated_at": "2025-01-10T20:50:03Z",
       "created_at": "2025-01-10T20:15:54Z",
-      "downloads": 116,
+      "downloads": 132,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -24164,7 +24324,7 @@
       "description": "",
       "updated_at": "2025-01-10T20:45:38Z",
       "created_at": "2025-01-10T20:31:50Z",
-      "downloads": 373,
+      "downloads": 384,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24177,7 +24337,7 @@
       "description": "",
       "updated_at": "2025-01-10T20:32:49Z",
       "created_at": "2025-01-10T20:18:25Z",
-      "downloads": 133,
+      "downloads": 135,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24306,7 +24466,7 @@
       "description": "",
       "updated_at": "2025-01-03T22:04:22Z",
       "created_at": "2024-12-27T06:19:56Z",
-      "downloads": 1,
+      "downloads": 3,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -24593,7 +24753,7 @@
       "description": "",
       "updated_at": "2024-12-18T17:47:56Z",
       "created_at": "2024-12-18T17:47:03Z",
-      "downloads": 23,
+      "downloads": 25,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24808,7 +24968,7 @@
       "description": "",
       "updated_at": "2024-12-04T08:27:45Z",
       "created_at": "2024-12-04T08:20:19Z",
-      "downloads": 16,
+      "downloads": 17,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24821,7 +24981,7 @@
       "description": "",
       "updated_at": "2024-12-04T00:55:58Z",
       "created_at": "2024-11-26T19:42:22Z",
-      "downloads": 40,
+      "downloads": 39,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -24954,7 +25114,7 @@
       "description": "",
       "updated_at": "2024-11-13T12:51:56Z",
       "created_at": "2024-02-08T17:47:54Z",
-      "downloads": 1036,
+      "downloads": 942,
       "likes": 146,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25073,7 +25233,7 @@
       "description": "",
       "updated_at": "2024-10-31T10:39:29Z",
       "created_at": "2024-07-21T18:45:50Z",
-      "downloads": 162,
+      "downloads": 160,
       "likes": 5,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25125,7 +25285,7 @@
       "description": "",
       "updated_at": "2024-10-31T06:54:24Z",
       "created_at": "2024-09-03T10:17:10Z",
-      "downloads": 1744,
+      "downloads": 1858,
       "likes": 8,
       "pipeline_tag": null,
       "main": false
@@ -25138,7 +25298,7 @@
       "description": "",
       "updated_at": "2024-10-29T02:28:00Z",
       "created_at": "2024-09-03T09:05:58Z",
-      "downloads": 1767,
+      "downloads": 1858,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -25151,7 +25311,7 @@
       "description": "",
       "updated_at": "2024-10-25T22:47:46Z",
       "created_at": "2024-09-02T14:59:21Z",
-      "downloads": 1286,
+      "downloads": 1321,
       "likes": 5,
       "pipeline_tag": null,
       "main": false
@@ -25198,7 +25358,7 @@
       "description": "",
       "updated_at": "2024-10-24T23:00:50Z",
       "created_at": "2024-09-03T08:44:18Z",
-      "downloads": 744,
+      "downloads": 807,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -25211,7 +25371,7 @@
       "description": "",
       "updated_at": "2024-10-24T23:00:15Z",
       "created_at": "2024-09-02T12:49:32Z",
-      "downloads": 911,
+      "downloads": 791,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -25224,7 +25384,7 @@
       "description": "",
       "updated_at": "2024-10-23T22:08:49Z",
       "created_at": "2024-09-02T19:27:58Z",
-      "downloads": 1383,
+      "downloads": 1325,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -25237,7 +25397,7 @@
       "description": "",
       "updated_at": "2024-10-23T22:08:22Z",
       "created_at": "2024-09-02T09:46:28Z",
-      "downloads": 992,
+      "downloads": 1027,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -25435,7 +25595,7 @@
       "description": "",
       "updated_at": "2024-09-25T17:48:47Z",
       "created_at": "2024-09-25T17:45:22Z",
-      "downloads": 9,
+      "downloads": 10,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25448,7 +25608,7 @@
       "description": "",
       "updated_at": "2024-09-25T08:38:55Z",
       "created_at": "2024-08-20T08:51:09Z",
-      "downloads": 25,
+      "downloads": 24,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -25461,7 +25621,7 @@
       "description": "",
       "updated_at": "2024-09-25T07:38:02Z",
       "created_at": "2024-09-25T06:49:54Z",
-      "downloads": 42,
+      "downloads": 78,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -25573,7 +25733,7 @@
       "description": "",
       "updated_at": "2024-09-14T10:15:27Z",
       "created_at": "2024-09-04T15:13:04Z",
-      "downloads": 7337,
+      "downloads": 7733,
       "likes": 7,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25680,7 +25840,7 @@
       "description": "",
       "updated_at": "2024-09-04T06:59:58Z",
       "created_at": "2024-09-04T06:58:40Z",
-      "downloads": 165,
+      "downloads": 167,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -25693,7 +25853,7 @@
       "description": "",
       "updated_at": "2024-09-04T06:55:51Z",
       "created_at": "2024-09-04T06:49:37Z",
-      "downloads": 156,
+      "downloads": 155,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -25719,7 +25879,7 @@
       "description": "",
       "updated_at": "2024-09-03T07:28:00Z",
       "created_at": "2024-07-22T00:07:12Z",
-      "downloads": 201,
+      "downloads": 234,
       "likes": 6,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25732,7 +25892,7 @@
       "description": "",
       "updated_at": "2024-09-03T07:26:17Z",
       "created_at": "2024-07-21T18:43:04Z",
-      "downloads": 69,
+      "downloads": 67,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25745,7 +25905,7 @@
       "description": "",
       "updated_at": "2024-09-03T07:21:16Z",
       "created_at": "2024-07-21T05:31:33Z",
-      "downloads": 1552,
+      "downloads": 1566,
       "likes": 14,
       "pipeline_tag": "text-generation",
       "main": false
@@ -25831,7 +25991,7 @@
       "description": "",
       "updated_at": "2024-08-30T16:26:20Z",
       "created_at": "2024-04-17T21:41:27Z",
-      "downloads": 63,
+      "downloads": 67,
       "likes": 14,
       "pipeline_tag": "text-generation",
       "main": false
@@ -26357,7 +26517,7 @@
       "description": "",
       "updated_at": "2024-07-02T05:50:31Z",
       "created_at": "2024-05-11T08:10:17Z",
-      "downloads": 35,
+      "downloads": 29,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -26370,7 +26530,7 @@
       "description": "",
       "updated_at": "2024-07-02T05:43:04Z",
       "created_at": "2024-05-08T08:40:05Z",
-      "downloads": 86,
+      "downloads": 80,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -26383,7 +26543,7 @@
       "description": "",
       "updated_at": "2024-07-02T04:55:34Z",
       "created_at": "2024-03-21T07:20:28Z",
-      "downloads": 114,
+      "downloads": 111,
       "likes": 6,
       "pipeline_tag": "text-generation",
       "main": false
@@ -26711,7 +26871,7 @@
       "description": "",
       "updated_at": "2024-06-13T09:48:18Z",
       "created_at": "2024-05-31T13:36:26Z",
-      "downloads": 61,
+      "downloads": 62,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -26875,7 +27035,7 @@
       "description": "",
       "updated_at": "2024-06-06T21:17:18Z",
       "created_at": "2024-06-06T20:11:24Z",
-      "downloads": 21,
+      "downloads": 20,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -26888,7 +27048,7 @@
       "description": "",
       "updated_at": "2024-06-06T21:10:36Z",
       "created_at": "2024-06-06T20:11:08Z",
-      "downloads": 16,
+      "downloads": 18,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27024,7 +27184,7 @@
       "description": "",
       "updated_at": "2024-05-24T13:21:26Z",
       "created_at": "2024-04-18T08:35:12Z",
-      "downloads": 32,
+      "downloads": 35,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -27050,7 +27210,7 @@
       "description": "",
       "updated_at": "2024-05-22T09:11:30Z",
       "created_at": "2024-02-26T07:16:49Z",
-      "downloads": 226,
+      "downloads": 234,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27344,7 +27504,7 @@
       "description": "",
       "updated_at": "2024-04-30T06:51:23Z",
       "created_at": "2024-04-06T14:22:50Z",
-      "downloads": 52,
+      "downloads": 54,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27357,7 +27517,7 @@
       "description": "",
       "updated_at": "2024-04-29T16:47:08Z",
       "created_at": "2024-04-27T21:18:37Z",
-      "downloads": 5,
+      "downloads": 6,
       "likes": 0,
       "pipeline_tag": "text-classification",
       "main": false
@@ -27547,7 +27707,7 @@
       "description": "",
       "updated_at": "2024-04-22T01:50:18Z",
       "created_at": "2023-10-31T03:08:04Z",
-      "downloads": 134,
+      "downloads": 132,
       "likes": 14,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27588,7 +27748,7 @@
       "description": "",
       "updated_at": "2024-04-20T12:24:51Z",
       "created_at": "2024-04-20T11:53:13Z",
-      "downloads": 178,
+      "downloads": 185,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27601,7 +27761,7 @@
       "description": "",
       "updated_at": "2024-04-19T01:13:08Z",
       "created_at": "2024-03-15T18:33:34Z",
-      "downloads": 44,
+      "downloads": 45,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27642,7 +27802,7 @@
       "description": "",
       "updated_at": "2024-04-14T18:28:08Z",
       "created_at": "2024-03-28T02:07:27Z",
-      "downloads": 22,
+      "downloads": 20,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27872,7 +28032,7 @@
       "description": "",
       "updated_at": "2024-04-04T21:04:00Z",
       "created_at": "2024-04-04T21:04:00Z",
-      "downloads": 119,
+      "downloads": 123,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27885,7 +28045,7 @@
       "description": "",
       "updated_at": "2024-04-04T21:03:23Z",
       "created_at": "2024-04-04T21:03:23Z",
-      "downloads": 177,
+      "downloads": 179,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27898,7 +28058,7 @@
       "description": "",
       "updated_at": "2024-04-04T20:15:44Z",
       "created_at": "2024-04-04T20:14:44Z",
-      "downloads": 84,
+      "downloads": 88,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27911,7 +28071,7 @@
       "description": "",
       "updated_at": "2024-04-04T20:14:34Z",
       "created_at": "2024-04-04T20:14:34Z",
-      "downloads": 51,
+      "downloads": 54,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -27924,7 +28084,7 @@
       "description": "",
       "updated_at": "2024-04-03T21:07:22Z",
       "created_at": "2023-07-24T22:23:14Z",
-      "downloads": 1263,
+      "downloads": 1288,
       "likes": 272,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28005,7 +28165,7 @@
       "description": "",
       "updated_at": "2024-03-27T12:59:09Z",
       "created_at": "2024-03-27T09:40:07Z",
-      "downloads": 19,
+      "downloads": 20,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28045,7 +28205,7 @@
       "description": "",
       "updated_at": "2024-03-23T18:15:04Z",
       "created_at": "2024-03-23T16:51:42Z",
-      "downloads": 20,
+      "downloads": 21,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28058,7 +28218,7 @@
       "description": "",
       "updated_at": "2024-03-23T18:14:43Z",
       "created_at": "2024-03-23T16:53:27Z",
-      "downloads": 31,
+      "downloads": 32,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28085,7 +28245,7 @@
       "description": "",
       "updated_at": "2024-03-22T18:48:39Z",
       "created_at": "2024-03-22T18:05:14Z",
-      "downloads": 21,
+      "downloads": 22,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28098,7 +28258,7 @@
       "description": "",
       "updated_at": "2024-03-21T20:54:51Z",
       "created_at": "2024-03-21T00:39:40Z",
-      "downloads": 14,
+      "downloads": 16,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28111,7 +28271,7 @@
       "description": "",
       "updated_at": "2024-03-21T20:54:33Z",
       "created_at": "2024-03-21T18:55:20Z",
-      "downloads": 25,
+      "downloads": 27,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28151,7 +28311,7 @@
       "description": "",
       "updated_at": "2024-03-20T03:31:47Z",
       "created_at": "2024-03-20T03:03:54Z",
-      "downloads": 48,
+      "downloads": 51,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28177,7 +28337,7 @@
       "description": "",
       "updated_at": "2024-03-17T11:58:01Z",
       "created_at": "2023-10-10T13:01:50Z",
-      "downloads": 110,
+      "downloads": 92,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -28218,7 +28378,7 @@
       "description": "",
       "updated_at": "2024-03-13T20:54:06Z",
       "created_at": "2024-03-13T20:37:23Z",
-      "downloads": 19,
+      "downloads": 20,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28245,7 +28405,7 @@
       "description": "",
       "updated_at": "2024-03-13T03:05:56Z",
       "created_at": "2024-03-09T22:10:03Z",
-      "downloads": 19,
+      "downloads": 20,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28298,7 +28458,7 @@
       "description": "",
       "updated_at": "2024-03-09T10:34:37Z",
       "created_at": "2024-02-14T13:32:29Z",
-      "downloads": 51,
+      "downloads": 54,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -28338,7 +28498,7 @@
       "description": "",
       "updated_at": "2024-03-08T19:56:19Z",
       "created_at": "2024-03-08T18:59:51Z",
-      "downloads": 51,
+      "downloads": 54,
       "likes": 5,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28443,7 +28603,7 @@
       "updated_at": "2024-02-28T12:53:59Z",
       "created_at": "2023-11-16T02:53:55Z",
       "downloads": 0,
-      "likes": 345,
+      "likes": 346,
       "pipeline_tag": "text-generation",
       "main": false
     },
@@ -28534,7 +28694,7 @@
       "description": "",
       "updated_at": "2024-02-25T20:56:53Z",
       "created_at": "2024-01-29T10:35:07Z",
-      "downloads": 976,
+      "downloads": 700,
       "likes": 71,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28641,7 +28801,7 @@
       "description": "",
       "updated_at": "2024-02-08T06:22:40Z",
       "created_at": "2024-01-28T07:17:22Z",
-      "downloads": 26,
+      "downloads": 27,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28654,7 +28814,7 @@
       "description": "",
       "updated_at": "2024-02-08T06:22:12Z",
       "created_at": "2024-02-01T22:50:25Z",
-      "downloads": 35,
+      "downloads": 36,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28667,7 +28827,7 @@
       "description": "",
       "updated_at": "2024-02-08T06:13:02Z",
       "created_at": "2024-01-28T12:05:35Z",
-      "downloads": 29,
+      "downloads": 30,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -28732,7 +28892,7 @@
       "description": "",
       "updated_at": "2024-02-02T21:00:29Z",
       "created_at": "2024-02-02T20:51:27Z",
-      "downloads": 11,
+      "downloads": 14,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -29085,7 +29245,7 @@
       "description": "",
       "updated_at": "2023-12-24T15:29:06Z",
       "created_at": "2023-12-24T14:57:11Z",
-      "downloads": 11,
+      "downloads": 12,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -29098,7 +29258,7 @@
       "description": "",
       "updated_at": "2023-12-24T14:56:30Z",
       "created_at": "2023-12-24T14:54:40Z",
-      "downloads": 10,
+      "downloads": 12,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -29124,7 +29284,7 @@
       "description": "",
       "updated_at": "2023-12-24T14:52:24Z",
       "created_at": "2023-12-24T14:51:18Z",
-      "downloads": 10,
+      "downloads": 11,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -29137,7 +29297,7 @@
       "description": "",
       "updated_at": "2023-12-24T14:50:43Z",
       "created_at": "2023-12-24T14:49:43Z",
-      "downloads": 11,
+      "downloads": 12,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -29214,7 +29374,7 @@
       "description": "",
       "updated_at": "2023-12-16T09:49:23Z",
       "created_at": "2023-10-10T13:02:55Z",
-      "downloads": 49,
+      "downloads": 46,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -29240,7 +29400,7 @@
       "description": "",
       "updated_at": "2023-12-16T09:48:06Z",
       "created_at": "2023-10-10T13:02:40Z",
-      "downloads": 212,
+      "downloads": 196,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -29253,7 +29413,7 @@
       "description": "",
       "updated_at": "2023-12-16T09:46:44Z",
       "created_at": "2023-10-10T13:02:23Z",
-      "downloads": 57,
+      "downloads": 59,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -29636,7 +29796,7 @@
       "description": "",
       "updated_at": "2023-11-18T07:42:04Z",
       "created_at": "2023-09-05T08:46:20Z",
-      "downloads": 43,
+      "downloads": 42,
       "likes": 0,
       "pipeline_tag": null,
       "main": false
@@ -30232,7 +30392,7 @@
       "description": "",
       "updated_at": "2023-10-23T11:40:57Z",
       "created_at": "2023-10-23T11:40:27Z",
-      "downloads": 12,
+      "downloads": 13,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -30271,7 +30431,7 @@
       "description": "",
       "updated_at": "2023-10-23T11:03:07Z",
       "created_at": "2023-07-20T14:13:08Z",
-      "downloads": 35,
+      "downloads": 32,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -30600,7 +30760,7 @@
       "description": "",
       "updated_at": "2023-10-05T15:51:22Z",
       "created_at": "2023-05-07T05:09:47Z",
-      "downloads": 5551,
+      "downloads": 5627,
       "likes": 213,
       "pipeline_tag": "text-generation",
       "main": false
@@ -30828,7 +30988,7 @@
       "description": "",
       "updated_at": "2023-09-14T04:19:16Z",
       "created_at": "2023-09-14T02:19:47Z",
-      "downloads": 111,
+      "downloads": 115,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -30841,7 +31001,7 @@
       "description": "",
       "updated_at": "2023-09-14T02:18:52Z",
       "created_at": "2023-09-13T03:07:42Z",
-      "downloads": 113,
+      "downloads": 116,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -30947,7 +31107,7 @@
       "description": "",
       "updated_at": "2023-09-03T09:24:40Z",
       "created_at": "2023-09-03T08:32:52Z",
-      "downloads": 9,
+      "downloads": 10,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -30987,7 +31147,7 @@
       "description": "",
       "updated_at": "2023-08-27T13:47:26Z",
       "created_at": "2023-08-26T07:37:38Z",
-      "downloads": 11,
+      "downloads": 12,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31267,7 +31427,7 @@
       "description": "",
       "updated_at": "2023-07-31T13:09:03Z",
       "created_at": "2023-07-31T12:42:17Z",
-      "downloads": 10,
+      "downloads": 11,
       "likes": 2,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31358,7 +31518,7 @@
       "description": "",
       "updated_at": "2023-07-27T17:01:36Z",
       "created_at": "2023-07-19T22:19:49Z",
-      "downloads": 9,
+      "downloads": 10,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31424,7 +31584,7 @@
       "description": "",
       "updated_at": "2023-07-24T07:02:05Z",
       "created_at": "2023-07-24T07:01:08Z",
-      "downloads": 16,
+      "downloads": 15,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31437,7 +31597,7 @@
       "description": "",
       "updated_at": "2023-07-24T05:33:52Z",
       "created_at": "2023-07-24T05:32:52Z",
-      "downloads": 11,
+      "downloads": 13,
       "likes": 0,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31450,7 +31610,7 @@
       "description": "",
       "updated_at": "2023-07-24T02:44:45Z",
       "created_at": "2023-07-24T02:42:13Z",
-      "downloads": 11,
+      "downloads": 12,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31528,7 +31688,7 @@
       "description": "",
       "updated_at": "2023-07-19T14:52:27Z",
       "created_at": "2023-07-19T14:49:34Z",
-      "downloads": 31,
+      "downloads": 27,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31593,7 +31753,7 @@
       "description": "",
       "updated_at": "2023-07-17T16:43:09Z",
       "created_at": "2023-07-17T15:16:30Z",
-      "downloads": 26,
+      "downloads": 22,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31606,7 +31766,7 @@
       "description": "",
       "updated_at": "2023-07-17T14:48:51Z",
       "created_at": "2023-07-17T13:44:36Z",
-      "downloads": 26,
+      "downloads": 24,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31645,7 +31805,7 @@
       "description": "",
       "updated_at": "2023-07-17T07:11:11Z",
       "created_at": "2023-07-17T02:07:03Z",
-      "downloads": 33,
+      "downloads": 29,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31671,7 +31831,7 @@
       "description": "",
       "updated_at": "2023-07-17T06:33:26Z",
       "created_at": "2023-07-17T01:08:57Z",
-      "downloads": 12,
+      "downloads": 13,
       "likes": 8,
       "pipeline_tag": null,
       "main": false
@@ -31751,7 +31911,7 @@
       "description": "",
       "updated_at": "2023-07-16T16:25:33Z",
       "created_at": "2023-07-16T14:47:37Z",
-      "downloads": 28,
+      "downloads": 24,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31898,7 +32058,7 @@
       "description": "",
       "updated_at": "2023-06-30T16:54:18Z",
       "created_at": "2023-04-01T17:49:02Z",
-      "downloads": 7831,
+      "downloads": 8165,
       "likes": 497,
       "pipeline_tag": "text-generation",
       "main": false
@@ -31965,7 +32125,7 @@
       "description": "",
       "updated_at": "2023-06-21T12:17:19Z",
       "created_at": "2023-06-21T12:17:14Z",
-      "downloads": 6,
+      "downloads": 5,
       "likes": 1,
       "pipeline_tag": null,
       "main": false
@@ -32152,7 +32312,7 @@
       "description": "",
       "updated_at": "2023-06-15T21:55:18Z",
       "created_at": "2022-09-14T14:04:38Z",
-      "downloads": 8753,
+      "downloads": 9043,
       "likes": 157,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32165,7 +32325,7 @@
       "description": "",
       "updated_at": "2023-06-15T21:55:03Z",
       "created_at": "2022-10-20T11:47:59Z",
-      "downloads": 3952,
+      "downloads": 4107,
       "likes": 170,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32520,7 +32680,7 @@
       "description": "",
       "updated_at": "2023-06-07T16:32:54Z",
       "created_at": "2023-06-07T16:31:13Z",
-      "downloads": 10,
+      "downloads": 11,
       "likes": 2,
       "pipeline_tag": null,
       "main": false
@@ -32651,7 +32811,7 @@
       "description": "",
       "updated_at": "2023-05-26T09:59:37Z",
       "created_at": "2023-04-09T22:06:55Z",
-      "downloads": 560,
+      "downloads": 572,
       "likes": 75,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32705,7 +32865,7 @@
       "description": "",
       "updated_at": "2023-05-24T23:36:26Z",
       "created_at": "2023-05-24T21:54:53Z",
-      "downloads": 17,
+      "downloads": 16,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32772,7 +32932,7 @@
       "description": "",
       "updated_at": "2023-05-21T12:15:54Z",
       "created_at": "2023-05-04T22:37:41Z",
-      "downloads": 451,
+      "downloads": 526,
       "likes": 40,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32785,7 +32945,7 @@
       "description": "",
       "updated_at": "2023-05-19T04:59:03Z",
       "created_at": "2023-05-18T22:04:18Z",
-      "downloads": 33,
+      "downloads": 35,
       "likes": 10,
       "pipeline_tag": null,
       "main": false
@@ -32889,7 +33049,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:09:50Z",
       "created_at": "2023-05-05T12:24:03Z",
-      "downloads": 173,
+      "downloads": 172,
       "likes": 58,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32902,7 +33062,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:09:24Z",
       "created_at": "2023-05-05T12:50:19Z",
-      "downloads": 150,
+      "downloads": 131,
       "likes": 20,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32915,7 +33075,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:08:58Z",
       "created_at": "2023-05-04T14:57:11Z",
-      "downloads": 169,
+      "downloads": 168,
       "likes": 12,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32928,7 +33088,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:08:27Z",
       "created_at": "2023-05-04T15:25:05Z",
-      "downloads": 154,
+      "downloads": 135,
       "likes": 8,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32941,7 +33101,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:06:18Z",
       "created_at": "2023-05-05T11:51:43Z",
-      "downloads": 185,
+      "downloads": 187,
       "likes": 4,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32954,7 +33114,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:05:07Z",
       "created_at": "2023-05-05T11:18:03Z",
-      "downloads": 184,
+      "downloads": 180,
       "likes": 1,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32967,7 +33127,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:04:11Z",
       "created_at": "2023-05-04T13:49:10Z",
-      "downloads": 274,
+      "downloads": 276,
       "likes": 3,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32980,7 +33140,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:01:06Z",
       "created_at": "2023-05-04T13:42:33Z",
-      "downloads": 594,
+      "downloads": 592,
       "likes": 7,
       "pipeline_tag": "text-generation",
       "main": false
@@ -32993,7 +33153,7 @@
       "description": "",
       "updated_at": "2023-05-15T10:00:20Z",
       "created_at": "2023-05-04T13:38:41Z",
-      "downloads": 391,
+      "downloads": 389,
       "likes": 8,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33006,7 +33166,7 @@
       "description": "",
       "updated_at": "2023-05-15T09:59:20Z",
       "created_at": "2023-05-04T13:36:31Z",
-      "downloads": 2736,
+      "downloads": 2723,
       "likes": 10,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33112,7 +33272,7 @@
       "description": "",
       "updated_at": "2023-05-03T14:06:19Z",
       "created_at": "2023-04-16T21:46:36Z",
-      "downloads": 27,
+      "downloads": 26,
       "likes": 6,
       "pipeline_tag": null,
       "main": false
@@ -33125,7 +33285,7 @@
       "description": "",
       "updated_at": "2023-05-03T14:06:12Z",
       "created_at": "2023-04-27T21:09:05Z",
-      "downloads": 583,
+      "downloads": 571,
       "likes": 3,
       "pipeline_tag": null,
       "main": false
@@ -33177,7 +33337,7 @@
       "description": "",
       "updated_at": "2023-04-27T17:49:19Z",
       "created_at": "2023-04-26T10:53:55Z",
-      "downloads": 16,
+      "downloads": 17,
       "likes": 4,
       "pipeline_tag": null,
       "main": false
@@ -33380,7 +33540,7 @@
       "description": "",
       "updated_at": "2023-03-13T12:19:44Z",
       "created_at": "2022-08-17T17:42:56Z",
-      "downloads": 465,
+      "downloads": 469,
       "likes": 14,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33393,7 +33553,7 @@
       "description": "",
       "updated_at": "2023-03-13T12:19:34Z",
       "created_at": "2022-09-14T14:04:13Z",
-      "downloads": 6257,
+      "downloads": 6445,
       "likes": 41,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33406,7 +33566,7 @@
       "description": "",
       "updated_at": "2023-03-13T12:19:24Z",
       "created_at": "2022-08-20T14:56:55Z",
-      "downloads": 1670,
+      "downloads": 1742,
       "likes": 28,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33419,7 +33579,7 @@
       "description": "",
       "updated_at": "2023-03-13T12:19:10Z",
       "created_at": "2022-07-28T08:36:14Z",
-      "downloads": 749,
+      "downloads": 758,
       "likes": 12,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33591,7 +33751,7 @@
       "description": "",
       "updated_at": "2022-09-14T13:54:48Z",
       "created_at": "2022-06-23T11:44:36Z",
-      "downloads": 136,
+      "downloads": 137,
       "likes": 8,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33604,7 +33764,7 @@
       "description": "",
       "updated_at": "2022-09-14T13:54:31Z",
       "created_at": "2022-07-20T01:53:29Z",
-      "downloads": 119,
+      "downloads": 121,
       "likes": 5,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33617,7 +33777,7 @@
       "description": "",
       "updated_at": "2022-09-14T13:54:23Z",
       "created_at": "2022-06-23T03:09:51Z",
-      "downloads": 138,
+      "downloads": 141,
       "likes": 5,
       "pipeline_tag": "text-generation",
       "main": false
@@ -33630,7 +33790,7 @@
       "description": "",
       "updated_at": "2022-09-14T13:54:15Z",
       "created_at": "2022-07-06T09:16:20Z",
-      "downloads": 167,
+      "downloads": 168,
       "likes": 6,
       "pipeline_tag": "text-generation",
       "main": false

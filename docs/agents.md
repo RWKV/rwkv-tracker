@@ -2,7 +2,7 @@
 
 All projects from the RWKV agent catalog, ordered by catalog update time.
 
-**Records:** 82 · **Snapshot:** 2027-01-01T12:58:45.873301Z · **[Source](https://agent.objects.rwkvos.com/en)**
+**Records:** 82 · **Snapshot:** 2027-01-02T11:38:02.632224Z · **[Source](https://agent.objects.rwkvos.com/en)**
 
 | Project | Updated | Stars | Classification |
 |---|---|---|---|
